@@ -1,6 +1,6 @@
 {
   "hero": {
-    "eyebrow": "THE ELDER SCROLLS ONLINE",
+    "eyebrow": "THE ELDER SCROLLS ONLINE ",
     "title": "ESO Addons Manager",
     "subtitle": "Your add-ons. Simplified.",
     "description": "Install, update and remove ESO add-ons. Scan your existing setup and let the app handle the libraries your add-ons need.",
@@ -8,9 +8,9 @@
     "platformLabel": "Available for",
     "screenshot": {
       "src": "/screenshots/main-interface.webp",
-      "alt": "ESO Addons Manager catalogue showing the selected add-on, its description and screenshot thumbnails",
       "width": 1919,
-      "height": 1040
+      "height": 1040,
+      "alt": "ESO Addons Manager catalogue showing the selected add-on, its description and screenshot thumbnails"
     }
   },
   "notice": {
