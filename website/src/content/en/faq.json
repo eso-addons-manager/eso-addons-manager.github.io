@@ -1,0 +1,78 @@
+{
+  "title": "Frequently Asked Questions",
+  "subtitle": "Answers about installation, safe setup, updates and troubleshooting.",
+  "items": [
+    {
+      "question": "What is ESO Addons Manager?",
+      "answer": "A free, open-source desktop app for managing The Elder Scrolls Online add-ons. It is a standalone alternative to Minion for installing, updating and removing add-ons."
+    },
+    {
+      "question": "Is ESO Addons Manager free?",
+      "answer": "Yes. The application is available under the MIT License, and its code and releases are published on GitHub."
+    },
+    {
+      "question": "Which systems are supported?",
+      "answer": "Windows x64, macOS on Apple Silicon (ARM64), and Linux x86-64."
+    },
+    {
+      "question": "How do I install the application?",
+      "answer": "Choose an installer, a Linux package or a standalone ZIP for your system. See Download and the first step of Getting Started for the platform instructions."
+    },
+    {
+      "question": "Will Sync delete files from my AddOns folder?",
+      "answer": "Yes. Sync deletes files and add-ons from the selected folder if the manager does not manage them. Back up that folder and scan for existing add-ons before syncing."
+    },
+    {
+      "question": "How do I bring my existing add-ons under management?",
+      "answer": "Select the game’s AddOns folder and choose Yes, scan when prompted. You can also use ☰ menu → AddOns folder → Scan. Review what the manager has adopted before starting Sync."
+    },
+    {
+      "question": "What does Sync on launch do?",
+      "answer": "It runs Sync when the app starts. Scan externally added add-ons before the next automatic sync, or the manager can delete them before you have a chance to scan."
+    },
+    {
+      "question": "How are dependencies handled?",
+      "answer": "The manager installs, updates and removes libraries as needed. If prompted, you can choose a provider and see any marked Recommended. The manager remembers the choice, and you can review or reset it in Libraries."
+    },
+    {
+      "question": "How do I update Tamriel Trade Centre prices?",
+      "answer": "With TTC installed, Sync can refresh its price tables. Set the toggle and choose Europe or America in ☰ menu → TTC prices."
+    },
+    {
+      "question": "What are Exclusions and Patches?",
+      "answer": "Exclusions protect matching files from deletion. Patches reapply find-and-replace rules during Sync. Built-in exclusions cover TTC and HarvestMap-Data when installed. You can add your own rules using regular expressions."
+    },
+    {
+      "question": "Can I use custom ZIP add-ons?",
+      "answer": "Yes. Put the ZIP in ☰ menu → App folders → Custom add-ons. Sync extracts it into AddOns and resolves its dependencies."
+    },
+    {
+      "question": "Which languages can I use in the application?",
+      "answer": "English, French, German, Spanish, Russian and Ukrainian. The app can follow your system language, and you can switch languages in the app."
+    },
+    {
+      "question": "How do I update the application?",
+      "answer": "The app can check for a new version and open the download page. Download and install the update yourself. In ☰ menu → Updates, select Check now or change the Check on launch setting."
+    },
+    {
+      "question": "Can I still use ESO Addons Updater?",
+      "answer": "Existing users can keep using it to update and launch the manager. For a new installation, download the manager directly."
+    },
+    {
+      "question": "Where can I find settings, cached files and logs?",
+      "answer": "Open Configuration, App cache or Custom add-ons from ☰ menu → App folders. For saved logs, use ☰ menu → Log → Open folder."
+    },
+    {
+      "question": "Why does Windows SmartScreen warn about the application?",
+      "answer": "The application is unsigned. Check that the file came from the original GitHub release and compare its hash before deciding whether to open it. If you decide to continue, select More info → Run anyway."
+    },
+    {
+      "question": "How do I verify a download?",
+      "answer": "Compute its SHA-256 hash and compare it with the entry for that file in SHA256SUMS from the same release."
+    },
+    {
+      "question": "How do I report an application problem?",
+      "answer": "Open ☰ menu → Support → Report a problem. Describe what happened and choose which diagnostics to include. The Support section also links to the public GitHub issue tracker."
+    }
+  ]
+}

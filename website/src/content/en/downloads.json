@@ -1,0 +1,43 @@
+{
+  "title": "Download",
+  "subtitle": "Choose the package for your system or use a standalone ZIP. Downloads come from the original GitHub release.",
+  "fallbackLink": "Open releases on GitHub",
+  "releaseLink": "View this release on GitHub",
+  "checksumNote": "Compare your download’s SHA-256 hash with the matching entry in SHA256SUMS from the same release.",
+  "latestVersion": "Stable release",
+  "publishedOn": "Published",
+  "noReleaseAvailable": "Check GitHub Releases for current downloads.",
+  "noPackagesAvailable": "No packages are available for this platform in the latest release.",
+  "noCompatiblePackages": "No packages are available for the listed platforms in the latest release.",
+  "checksumsLabel": "Checksums",
+  "unclassifiedAssets": "Other files",
+  "packageLabels": {
+    "exe": "Installer (EXE)",
+    "zip": "Standalone (ZIP)",
+    "dmg": "Disk Image (DMG)",
+    "appimage": "AppImage",
+    "deb": "Debian (DEB)",
+    "rpm": "RPM",
+    "pkgTarZst": "Arch (pkg.tar.zst)"
+  },
+  "platforms": [
+    {
+      "name": "Windows",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Windows x64. Choose the installer or a standalone ZIP. The app is unsigned, so SmartScreen may show an unknown-publisher warning."
+    },
+    {
+      "name": "macOS",
+      "detail": "Apple Silicon ARM64",
+      "architecture": "ARM64",
+      "note": "macOS requires Apple Silicon (ARM64). Choose a DMG or a standalone ZIP."
+    },
+    {
+      "name": "Linux",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Linux x86-64. Choose DEB, RPM or an Arch package for your distribution, or use the AppImage or standalone ZIP."
+    }
+  ]
+}

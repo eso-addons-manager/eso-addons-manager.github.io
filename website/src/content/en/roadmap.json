@@ -1,0 +1,12 @@
+{
+  "title": "Roadmap",
+  "subtitle": "Follow GitHub Releases for shipped features.",
+  "plannedBadge": "Unconfirmed",
+  "items": [
+    {
+      "title": "Import and export of installed add-ons",
+      "description": "Availability and timing await confirmation from the application maintainer.",
+      "status": "planned"
+    }
+  ]
+}

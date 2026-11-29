@@ -1,0 +1,55 @@
+{
+  "title": "Screenshots",
+  "subtitle": "Explore the real ESO Addons Manager interface. Select any screenshot to view it at full size.",
+  "viewFullSize": "View full size (opens in a new tab)",
+  "items": [
+    {
+      "src": "/screenshots/main-interface.webp",
+      "title": "Catalogue",
+      "description": "Browse add-ons with search, filters, sorting and detailed descriptions.",
+      "alt": "Catalogue with a selected add-on, its description and screenshot thumbnails"
+    },
+    {
+      "src": "/screenshots/installed-addons.webp",
+      "title": "Installed add-ons",
+      "description": "View and manage your installed ESO add-ons.",
+      "alt": "Catalogue showing installed add-ons and their details"
+    },
+    {
+      "src": "/screenshots/dependencies.webp",
+      "title": "Dependencies",
+      "description": "Browse dependencies using the dedicated catalogue filter.",
+      "alt": "Active Dependencies filter with a list of libraries"
+    },
+    {
+      "src": "/screenshots/libraries.webp",
+      "title": "Library management",
+      "description": "Review available library providers and recommended selections.",
+      "alt": "Libraries tab showing alternative providers for LibAddonMenu"
+    },
+    {
+      "src": "/screenshots/exclusions.webp",
+      "title": "Exclusions",
+      "description": "Configure custom exclusions and review automatic exclusions.",
+      "alt": "Exclusions tab with editable rules and a separate automatic rules list"
+    },
+    {
+      "src": "/screenshots/favourites.webp",
+      "title": "Favourites",
+      "description": "Quickly access add-ons marked as favourites.",
+      "alt": "Catalogue filtered to show favourite add-ons"
+    },
+    {
+      "src": "/screenshots/diagnostic-log.webp",
+      "title": "Diagnostic log",
+      "description": "Review application activity and synchronization results.",
+      "alt": "Log tab showing synchronization and other recorded application events"
+    },
+    {
+      "src": "/screenshots/menu.webp",
+      "title": "Application menu",
+      "description": "Access TTC price updates, folder options, language settings and update checks.",
+      "alt": "Application menu open with update, folder, language and TTC options"
+    }
+  ]
+}

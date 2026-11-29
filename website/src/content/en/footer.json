@@ -1,0 +1,37 @@
+{
+  "tagline": "Your add-ons. Simplified.",
+  "disclaimerTitle": "Independent project disclaimer",
+  "disclaimerBody": "An independent presentation website for ESO Addons Manager. The desktop application is maintained by powerbq.",
+  "notAffiliated": "This website is not affiliated with, endorsed by, or sponsored by ZeniMax Media Inc. or Bethesda Softworks. The Elder Scrolls Online and related trademarks belong to their respective owners.",
+  "sections": "Sections",
+  "resourcesTitle": "Resources",
+  "links": [
+    {
+      "label": "Application repository",
+      "url": "https://github.com/powerbq/eso-addons-manager",
+      "icon": "gitBranch"
+    },
+    {
+      "label": "Application releases",
+      "url": "https://github.com/powerbq/eso-addons-manager/releases",
+      "icon": "github"
+    },
+    {
+      "label": "Application license (MIT)",
+      "url": "https://github.com/powerbq/eso-addons-manager/blob/v0.4.0/LICENSE",
+      "icon": "fileText"
+    },
+    {
+      "label": "Website repository",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io",
+      "icon": "globe"
+    },
+    {
+      "label": "Website license (MIT)",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io/blob/main/LICENSE",
+      "icon": "fileText"
+    }
+  ],
+  "license": "MIT License",
+  "copyright": "ESO Addons Manager website contributors"
+}

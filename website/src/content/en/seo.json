@@ -1,0 +1,10 @@
+{
+  "title": "ESO Addons Manager for The Elder Scrolls Online",
+  "description": "Install, update and remove ESO add-ons on Windows, macOS and Linux. Browse downloads, learn how to scan your AddOns folder and manage required libraries.",
+  "author": "ESO Addons Manager website contributors",
+  "socialImage": {
+    "src": "/brand/open-graph.png",
+    "width": 1200,
+    "height": 630
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Features",
+  "subtitle": "Browse add-ons, adopt your existing setup and keep your add-ons and libraries up to date.",
+  "items": [
+    {
+      "icon": "download",
+      "title": "Install, update and remove add-ons",
+      "description": "Manage catalogue add-ons and their updates in one place."
+    },
+    {
+      "icon": "refresh",
+      "title": "Sync add-ons and libraries",
+      "description": "Run Sync to update your managed add-ons and the libraries they use."
+    },
+    {
+      "icon": "link",
+      "title": "Automatic dependencies",
+      "description": "Required libraries are installed and updated automatically. The manager removes libraries that are no longer needed."
+    },
+    {
+      "icon": "search",
+      "title": "Scan for existing add-ons",
+      "description": "Bring add-ons already in your AddOns folder under management before you sync."
+    },
+    {
+      "icon": "rocket",
+      "title": "Sync on launch",
+      "description": "Run Sync automatically when the app opens. Enable it after you have scanned and reviewed your setup."
+    },
+    {
+      "icon": "library",
+      "title": "Choose library providers",
+      "description": "If the manager needs you to pick a provider, it remembers your choice. Review it in Libraries or restore automatic selection there."
+    },
+    {
+      "icon": "ban",
+      "title": "Exclusions and file patches",
+      "description": "Protect matching files from cleanup with Exclusions. Use Patches to reapply targeted changes to add-on files during Sync."
+    },
+    {
+      "icon": "package",
+      "title": "Custom ZIP add-ons",
+      "description": "Keep ZIP add-ons from outside the catalogue in the Custom add-ons folder. Sync extracts them and resolves their dependencies."
+    },
+    {
+      "icon": "star",
+      "title": "Search and save favourites",
+      "description": "Search by name, author or folder. Use catalogue filters and keep useful add-ons in Favourites."
+    },
+    {
+      "icon": "coins",
+      "title": "Tamriel Trade Centre prices",
+      "description": "Update TTC price tables during Sync when TTC is installed. Select Europe or America in TTC prices."
+    },
+    {
+      "icon": "fileText",
+      "title": "Six languages and update checks",
+      "description": "The app can use your system language, and you can switch languages in the app. Update checks can open the download page for a new version."
+    }
+  ]
+}

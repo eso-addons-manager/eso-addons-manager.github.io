@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "eyebrow": "THE ELDER SCROLLS ONLINE",
+    "title": "ESO Addons Manager",
+    "subtitle": "Your add-ons. Simplified.",
+    "description": "Install, update and remove ESO add-ons. Scan your existing setup and let the app handle the libraries your add-ons need.",
+    "viewDownloads": "View downloads",
+    "platformLabel": "Available for",
+    "screenshot": {
+      "src": "/screenshots/main-interface.webp",
+      "alt": "ESO Addons Manager catalogue showing the selected add-on, its description and screenshot thumbnails",
+      "width": 1919,
+      "height": 1040
+    }
+  },
+  "notice": {
+    "title": "Important notice before first use",
+    "body": "Back up your AddOns folder before first use. Sync deletes files and add-ons from the selected folder if the manager does not manage them. Choose the folder carefully.",
+    "bullets": [
+      "In ☰ menu → AddOns folder, use Choose or Change to select the game’s AddOns directory.",
+      "Run Scan and review what the manager has adopted before the first Sync.",
+      "Keep Sync on launch off until scanning is complete. An automatic sync can delete externally added files before you have a chance to scan them."
+    ]
+  }
+}
