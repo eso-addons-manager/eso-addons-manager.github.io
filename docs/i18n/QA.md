@@ -17,7 +17,10 @@
 - PASS — англійський HTML, порядок секцій, адреси, попередження та метадані збігаються з еталоном. Вміст скриншотів нижче шапки збігається піксельно при 390 і 1440 px. Git підтвердив незмінність `website/src/content/en/` і `website/public/`.
 - NOT APPLICABLE — окремий блок Changelog відсутній у вихідному сайті. Посилання в перекладах позначають оригінальну мову приміток GitHub.
 - NOT VERIFIED — hosted save через Pages CMS. Потрібен сеанс входу в Pages CMS через GitHub. Для перевірки достатньо зберегти одну локалізовану форму в гілці для попереднього перегляду та відкрити її повторно.
-- NOT VERIFIED — CI pull request і публікація. Див. [PROGRESS.md](./PROGRESS.md).
+- PASS — GitHub Actions перевірив PR №1 і створив preview-артефакт. [CI](https://github.com/eso-addons-manager/eso-addons-manager.github.io/actions/runs/46513494389)
+- PASS — GitHub Pages опублікував `58e8fa393ba20e632402158d0a2d41983710a542`. Production підтвердив цей `siteSha` і стабільний реліз `v0.4.0`. [Деплой](https://github.com/eso-addons-manager/eso-addons-manager.github.io/actions/runs/46513684567)
+- PASS — `/`, `/fr/`, `/de/`, `/es/` і `/uk/` повертають HTTP 200. Перевірено мову HTML, canonical, взаємні hreflang, sitemap, локалізовані 404, англійський еталон і порядок файлів релізу.
+- PASS — Chrome на production повторив перевірки всіх п’яти мов на семи ширинах. Перевірено перезавантаження, навігацію, мобільне меню, клавіатуру, перемикання без JavaScript, збереження секції, скриншоти, FAQ та відсутність помилок і зайвих запитів. [Production](https://eso-addons-manager.github.io/)
 
 ## Файли
 
