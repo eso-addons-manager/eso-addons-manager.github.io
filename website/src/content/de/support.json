@@ -1,0 +1,31 @@
+{
+  "title": "Hilfe",
+  "subtitle": "Erhalten Sie Unterstützung zur Anwendung oder melden Sie ein Problem auf dieser Website.",
+  "channels": [
+    {
+      "label": "Hilfe zur Anwendung",
+      "description": "Wählen Sie in der Anwendung ☰ → „Support“ → „Problem melden“, um Anhänge auszuwählen und einen Bericht an den Entwickler zu senden. Öffentliche Meldungen können Sie über GitHub Issues einreichen.",
+      "linkLabel": "Problem mit der Anwendung melden",
+      "url": "https://github.com/powerbq/eso-addons-manager/issues",
+      "icon": "alertCircle"
+    },
+    {
+      "label": "Hilfe zur Website",
+      "description": "Melden Sie falsche Informationen, Barrieren oder defekte Links auf dieser Website.",
+      "linkLabel": "Problem mit der Website melden",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io/issues",
+      "icon": "globe"
+    }
+  ],
+  "reportGuideTitle": "Eine hilfreiche Fehlermeldung schreiben",
+  "reportGuideIntro": "Mit diesen Angaben kann das Projektteam das Problem nachvollziehen und beheben. Fügen Sie hinzu, was auf Ihren Fall zutrifft:",
+  "reportGuideItems": [
+    "Version der Anwendung, falls relevant",
+    "Betriebssystem",
+    "Beschreibung des Problems",
+    "Schritte zum Reproduzieren",
+    "Erwartetes und tatsächliches Ergebnis",
+    "Relevante Bildschirmfotos oder Protokolle aus ☰ → „Protokoll“ → „Ordner öffnen“"
+  ],
+  "privacyWarning": "Geben Sie in öffentlichen Fehlermeldungen keine Passwörter, Zugriffstoken oder persönlichen Daten an."
+}

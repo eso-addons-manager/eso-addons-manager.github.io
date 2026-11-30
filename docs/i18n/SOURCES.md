@@ -17,3 +17,4 @@
 | Мова | Add-on | Scan | Sync | Sync on launch | Libraries | Exclusions | Patches |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Français | addon | Analyser | Synchroniser | Synchroniser au démarrage | Bibliothèques | Exclusions | Correctifs |
+| Deutsch | Addon | Scannen | Synchronisieren | Beim Start synchronisieren | Bibliotheken | Ausschlüsse | Patches |

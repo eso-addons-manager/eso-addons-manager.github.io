@@ -1,0 +1,55 @@
+{
+  "title": "Bildschirmfotos",
+  "subtitle": "Sehen Sie sich die Oberfläche von ESO Addons Manager an. Jedes Bildschirmfoto lässt sich in Originalgröße öffnen.",
+  "viewFullSize": "In Originalgröße öffnen (neuer Tab)",
+  "items": [
+    {
+      "src": "/screenshots/main-interface.webp",
+      "title": "Katalog",
+      "description": "Durchsuchen, filtern und sortieren Sie Addons und lesen Sie die Beschreibungen.",
+      "alt": "Katalog mit einem ausgewählten Addon, seiner Beschreibung und Vorschaubildern"
+    },
+    {
+      "src": "/screenshots/installed-addons.webp",
+      "title": "Installierte Addons",
+      "description": "Sehen und verwalten Sie Ihre installierten ESO-Addons.",
+      "alt": "Katalogansicht mit installierten Addons und ihren Details"
+    },
+    {
+      "src": "/screenshots/dependencies.webp",
+      "title": "Abhängigkeiten",
+      "description": "Zeigen Sie mit dem Katalogfilter die verfügbaren Abhängigkeiten an.",
+      "alt": "Aktiver Filter Abhängigkeiten mit einer Liste von Bibliotheken"
+    },
+    {
+      "src": "/screenshots/libraries.webp",
+      "title": "Bibliotheken verwalten",
+      "description": "Sehen Sie verfügbare Bibliotheksanbieter und empfohlene Optionen.",
+      "alt": "Tab Bibliotheken mit alternativen Anbietern für LibAddonMenu"
+    },
+    {
+      "src": "/screenshots/exclusions.webp",
+      "title": "Ausschlussregeln",
+      "description": "Richten Sie eigene Ausschlüsse ein und prüfen Sie automatische Regeln.",
+      "alt": "Tab Ausschlüsse mit bearbeitbaren Regeln und einer separaten Liste automatischer Regeln"
+    },
+    {
+      "src": "/screenshots/favourites.webp",
+      "title": "Favoriten",
+      "description": "Greifen Sie schnell auf Addons zu, die Sie als Favoriten gespeichert haben.",
+      "alt": "Katalogansicht mit als Favoriten gespeicherten Addons"
+    },
+    {
+      "src": "/screenshots/diagnostic-log.webp",
+      "title": "Diagnoseprotokoll",
+      "description": "Prüfen Sie die Anwendungsaktivität und die Ergebnisse der Synchronisierung.",
+      "alt": "Tab Protokoll mit Synchronisierungsergebnissen und weiteren Anwendungsereignissen"
+    },
+    {
+      "src": "/screenshots/menu.webp",
+      "title": "Anwendungsmenü",
+      "description": "Öffnen Sie Optionen für TTC-Preise, Ordner, Sprache und Update-Prüfung.",
+      "alt": "Geöffnetes Anwendungsmenü mit Optionen für Updates, Ordner, Sprache und TTC"
+    }
+  ]
+}
