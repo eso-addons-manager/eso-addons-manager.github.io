@@ -1,0 +1,61 @@
+{
+  "title": "Funciones",
+  "subtitle": "Explora el catálogo, incorpora los complementos que ya tienes y mantén tus complementos y bibliotecas al día.",
+  "items": [
+    {
+      "icon": "download",
+      "title": "Instalar, actualizar y eliminar complementos",
+      "description": "Gestiona los complementos del catálogo y sus actualizaciones desde un solo lugar."
+    },
+    {
+      "icon": "refresh",
+      "title": "Sincronizar complementos y bibliotecas",
+      "description": "Usa «Sincronizar» para actualizar los complementos gestionados y las bibliotecas que utilizan."
+    },
+    {
+      "icon": "link",
+      "title": "Gestión automática de dependencias",
+      "description": "El gestor instala y actualiza las bibliotecas necesarias y elimina las que ningún complemento necesita."
+    },
+    {
+      "icon": "search",
+      "title": "Analizar los complementos existentes",
+      "description": "Incorpora los complementos que ya están en tu carpeta AddOns antes de sincronizar."
+    },
+    {
+      "icon": "rocket",
+      "title": "Sincronizar al iniciar",
+      "description": "Sincroniza de forma automática al abrir la aplicación. Activa la opción después de analizar la carpeta y revisar los resultados."
+    },
+    {
+      "icon": "library",
+      "title": "Elegir proveedores de bibliotecas",
+      "description": "Si el gestor te pide elegir un proveedor, recordará la elección. Puedes cambiarla o restablecer la selección automática en «Bibliotecas»."
+    },
+    {
+      "icon": "ban",
+      "title": "Exclusiones y parches de archivos",
+      "description": "Protege archivos frente a la eliminación con «Exclusiones» y vuelve a aplicar cambios concretos al sincronizar con «Parches»."
+    },
+    {
+      "icon": "package",
+      "title": "Complementos personalizados en ZIP",
+      "description": "Guarda los ZIP ajenos al catálogo en «Complementos personalizados». El gestor los extrae y resuelve sus dependencias al sincronizar."
+    },
+    {
+      "icon": "star",
+      "title": "Buscar y guardar favoritos",
+      "description": "Busca por nombre, autor o carpeta. Usa los filtros del catálogo y guarda los complementos útiles en «Favoritos»."
+    },
+    {
+      "icon": "coins",
+      "title": "Precios de Tamriel Trade Centre",
+      "description": "Actualiza las tablas de precios al sincronizar si tienes TTC instalado. Elige Europa o América en «Precios TTC»."
+    },
+    {
+      "icon": "fileText",
+      "title": "Seis idiomas y comprobación de actualizaciones",
+      "description": "Usa el idioma de tu sistema o selecciona otro en la aplicación. Al encontrar una versión nueva, el gestor puede abrir su página de descarga."
+    }
+  ]
+}

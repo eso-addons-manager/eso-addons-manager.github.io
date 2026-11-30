@@ -8,7 +8,7 @@ export const localeInfo = {
 
 export type Locale = keyof typeof localeInfo;
 export const defaultLocale = 'en';
-export const locales: readonly Locale[] = ['en', 'fr', 'de'];
+export const locales: readonly Locale[] = ['en', 'fr', 'de', 'es'];
 
 export function localePath(locale: Locale) {
   return locale === defaultLocale ? '/' : `/${locale}/`;

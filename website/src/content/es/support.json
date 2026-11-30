@@ -1,0 +1,31 @@
+{
+  "title": "Ayuda",
+  "subtitle": "Obtén ayuda con la aplicación o informa de un problema en este sitio.",
+  "channels": [
+    {
+      "label": "Ayuda con la aplicación",
+      "description": "En la aplicación, usa ☰ → «Soporte» → «Informar de un problema» para elegir qué adjuntar y enviar un informe a quien desarrolla la aplicación. Para un informe público, usa GitHub Issues.",
+      "linkLabel": "Informar de un problema con la aplicación",
+      "url": "https://github.com/powerbq/eso-addons-manager/issues",
+      "icon": "alertCircle"
+    },
+    {
+      "label": "Ayuda con el sitio",
+      "description": "Informa de datos incorrectos, problemas de accesibilidad o enlaces rotos en este sitio.",
+      "linkLabel": "Informar de un problema en el sitio",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io/issues",
+      "icon": "globe"
+    }
+  ],
+  "reportGuideTitle": "Cómo redactar un informe útil",
+  "reportGuideIntro": "Estos datos ayudan a reproducir el problema y corregirlo. Incluye los que correspondan:",
+  "reportGuideItems": [
+    "Versión de la aplicación, si procede",
+    "Sistema operativo",
+    "Descripción del problema",
+    "Pasos para reproducirlo",
+    "Resultado esperado y resultado obtenido",
+    "Capturas pertinentes o registros de ☰ → «Registro» → «Abrir carpeta»"
+  ],
+  "privacyWarning": "No incluyas contraseñas, tokens ni datos personales en informes públicos."
+}

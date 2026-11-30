@@ -1,0 +1,6 @@
+{
+  "languageLabel": "Idioma del sitio",
+  "notFoundTitle": "Página no encontrada",
+  "notFoundDescription": "La página solicitada no se encuentra en el sitio de {brand}.",
+  "notFoundHome": "Volver al inicio"
+}

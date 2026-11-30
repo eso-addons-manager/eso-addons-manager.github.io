@@ -1,0 +1,10 @@
+{
+  "title": "ESO Addons Manager para The Elder Scrolls Online",
+  "description": "Instala, actualiza y elimina complementos de ESO en Windows, macOS y Linux. Consulta las descargas y aprende a analizar la carpeta AddOns y gestionar sus bibliotecas.",
+  "author": "Colaboradores del sitio de ESO Addons Manager",
+  "socialImage": {
+    "src": "/brand/open-graph.png",
+    "width": 1200,
+    "height": 630
+  }
+}

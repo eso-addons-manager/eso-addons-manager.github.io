@@ -18,3 +18,4 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Français | addon | Analyser | Synchroniser | Synchroniser au démarrage | Bibliothèques | Exclusions | Correctifs |
 | Deutsch | Addon | Scannen | Synchronisieren | Beim Start synchronisieren | Bibliotheken | Ausschlüsse | Patches |
+| Español | complemento | Analizar | Sincronizar | Sincronizar al iniciar | Bibliotecas | Exclusiones | Parches |
