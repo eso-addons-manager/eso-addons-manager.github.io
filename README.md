@@ -6,14 +6,16 @@ This community-created site is not affiliated with, endorsed by, or sponsored by
 
 ## Stack and structure
 
-The site uses Astro, TypeScript and CSS. Pages CMS edits English content stored as JSON and Markdown. GitHub Actions builds and publishes the static site to GitHub Pages.
+The site uses Astro, TypeScript and CSS. Pages CMS edits content stored as JSON and Markdown. GitHub Actions builds and publishes the five static language versions to GitHub Pages.
+
+[English](https://eso-addons-manager.github.io/) · [Français](https://eso-addons-manager.github.io/fr/) · [Deutsch](https://eso-addons-manager.github.io/de/) · [Español](https://eso-addons-manager.github.io/es/) · [Українська](https://eso-addons-manager.github.io/uk/)
 
 | Path | Purpose |
 | --- | --- |
 | [website/](./website/) | Astro project, npm lockfile and build configuration |
 | [website/src/pages/](./website/src/pages/) | Homepage, 404 and static endpoints |
 | [website/src/components/](./website/src/components/) and [website/src/styles/](./website/src/styles/) | Layout components, homepage sections and styling |
-| [website/src/content/en/](./website/src/content/en/) | English copy and Markdown setup steps |
+| [website/src/content/](./website/src/content/) | JSON copy and Markdown setup steps by language |
 | [website/public/](./website/public/) | Brand assets and screenshots |
 | [website/scripts/](./website/scripts/) and [website/tests/](./website/tests/) | Release refresh, build verification and tests |
 | [.pages.yml](./.pages.yml) | Pages CMS fields and media directories |
@@ -49,7 +51,7 @@ Open [localhost:4321](http://127.0.0.1:4321/).
 
 ## Edit content with Pages CMS
 
-Sign in to [Pages CMS](https://app.pagescms.org/) with GitHub and open the site repository. The Pages CMS GitHub App needs write access to the repository. Select a branch, edit a form such as **FAQ** or **Getting Started steps**, and choose **Save**. Use a branch based on current `main` for drafts. Saving approved content on `main` starts production deployment.
+Sign in to [Pages CMS](https://app.pagescms.org/) with GitHub and open the site repository. The Pages CMS GitHub App needs write access to the repository. Select a branch and open the section for the language you want to edit. Use a branch based on current `main` for drafts. Saving approved content on `main` starts production deployment.
 
 ## Releases and deployment
 

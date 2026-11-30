@@ -17,7 +17,7 @@ const nav = navigation(content.nav, locale);
 const meta = {
   ...content.meta,
   title: `${content.ui.notFoundTitle} — ${content.header.brandName}`,
-  description: content.ui.notFoundDescription.replace('{brand}', content.header.brandName),
+  description: content.ui.notFoundDescription.replace('{brand}', () => content.header.brandName),
 };
 ---
 

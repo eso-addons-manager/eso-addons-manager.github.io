@@ -18,7 +18,7 @@ export async function loadSiteContent(locale: Locale = defaultLocale) {
     ui,
     ...editorial
   } = Object.fromEntries(Object.entries(jsonFiles).filter(([path]) => path.startsWith(directory))
-    .map(([path, value]) => [path.slice(directory.length, -'.json'.length), value]));
+    .map(([path, value]) => [path.slice(directory.length, -5), value]));
   const result = editorialContentSchema.safeParse(editorial);
 
   if (!result.success) {

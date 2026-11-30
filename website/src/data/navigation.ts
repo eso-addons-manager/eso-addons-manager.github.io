@@ -1,5 +1,5 @@
 import type { SiteContent } from './types';
-import { defaultLocale, localePath, type Locale } from './locales';
+import { defaultLocale, localePath, type Locale } from './locales.ts';
 
 export const sectionLabels = {
   features: 'features',

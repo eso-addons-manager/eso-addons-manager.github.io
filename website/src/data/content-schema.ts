@@ -1,7 +1,7 @@
 import { z } from 'astro/zod';
-import { icons, platformIcons, type IconName } from './icons';
-import { sectionLabels } from './navigation';
-import { isHttpsUrl, isPublicImagePath } from './content-policy';
+import { icons, platformIcons, type IconName } from './icons.ts';
+import { sectionLabels } from './navigation.ts';
+import { isHttpsUrl, isPublicImagePath } from './content-policy.ts';
 
 const text = z.string().trim().min(1);
 const icon = z.enum(Object.keys(icons) as IconName[]);

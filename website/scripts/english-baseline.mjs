@@ -1,4 +1,18 @@
 import { createHash } from 'node:crypto';
+import { readdir, readFile } from 'node:fs/promises';
+
+export async function englishEditorialDigest() {
+  const directory = new URL('../src/content/en/', import.meta.url);
+  const paths = (await readdir(directory, { recursive: true }))
+    .map((path) => path.replaceAll('\\', '/'))
+    .filter((path) => /\.(json|md)$/.test(path))
+    .sort();
+  const files = await Promise.all(paths.map(async (path) => {
+    const text = await readFile(new URL(path, directory), 'utf8');
+    return [path, text.replaceAll('\r\n', '\n')];
+  }));
+  return createHash('sha256').update(JSON.stringify(files)).digest('hex');
+}
 
 export function englishPageDigest(html, includeRelease = false) {
   let page = html

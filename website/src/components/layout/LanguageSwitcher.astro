@@ -33,15 +33,23 @@ const { locale, label } = Astro.props;
 
   if (switcher && summary) {
     const links = [...switcher.querySelectorAll<HTMLAnchorElement>('a[hreflang]')];
-    const ids = new Set([...document.querySelectorAll('main[id], main > section[id]')].map(({ id }) => `#${id}`));
+    const sections = [...document.querySelectorAll<HTMLElement>('main > section[id]')];
+    const anchors = new Set(['#main-content', ...sections.map(({ id }) => `#${id}`)]);
     const updateLinks = () => {
       const { hash } = window.location;
-      for (const link of links) link.hash = ids.has(hash) ? hash : '';
+      const readingLine = window.innerHeight * 0.425;
+      const activeSection = switcher.open && window.scrollY > 0 && sections.find((section) => {
+        const { top, bottom } = section.getBoundingClientRect();
+        return top <= readingLine && bottom > readingLine;
+      });
+      const target = anchors.has(hash) ? hash : activeSection ? `#${activeSection.id}` : '';
+      for (const link of links) link.hash = target;
     };
 
     updateLinks();
     window.addEventListener('hashchange', updateLinks);
     window.addEventListener('pageshow', updateLinks);
+    switcher.addEventListener('toggle', updateLinks);
 
     switcher.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && switcher.open) {

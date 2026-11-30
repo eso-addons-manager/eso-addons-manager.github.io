@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile, stat } from 'node:fs/promises';
 import { parseReleaseSnapshot } from '../src/data/github.ts';
 import { defaultLocale, localeInfo, localePath, locales } from '../src/data/locales.ts';
-import { englishPageDigest } from './english-baseline.mjs';
+import { englishEditorialDigest, englishPageDigest } from './english-baseline.mjs';
 
 const dist = new URL('../dist/', import.meta.url);
 const site = new URL('https://eso-addons-manager.github.io/');
@@ -22,11 +22,14 @@ assert.ok(robots.split(/\r?\n/).includes(`Sitemap: ${new URL('/sitemap.xml', sit
 const snapshot = parseReleaseSnapshot(JSON.parse(releaseData));
 if (process.env.GITHUB_SHA) assert.equal(snapshot.siteSha, process.env.GITHUB_SHA, 'Release data must match the build commit.');
 
-// Captured from the English build at 801cba8 before localization.
-assert.equal(englishPageDigest(home), 'd8ed5e4a459f4fb0bf81b50477f7ca88b7a0318f4f03c0d26b63d98587a8e720', 'English homepage differs from the approved baseline.');
-assert.equal(englishPageDigest(notFound), 'b86e8cfb681ca1cb6710c6ffb5121f1775a5551fe38c043333dcef92570b0337', 'English 404 differs from the approved baseline.');
-if (snapshot.fingerprint === '37e68f40162461019a52b3b7cfcb16039219426e26c6488da08759527475a146') {
-  assert.equal(englishPageDigest(home, true), '69bbf28aec285815ed4462f6146cd3130bf9695621d44953f142bd1679c6ef43', 'English release display differs from the approved baseline.');
+// Compare the rendered baseline on identical editorial input. CMS edits can still ship normally.
+const baselineContent = await englishEditorialDigest() === 'd1f4d2a176e17a56e64fb48fadf6f85c607967046fd7f2ae926eba24ef901898';
+if (baselineContent) {
+  assert.equal(englishPageDigest(home), 'd8ed5e4a459f4fb0bf81b50477f7ca88b7a0318f4f03c0d26b63d98587a8e720', 'English homepage differs from the baseline at 801cba8.');
+  assert.equal(englishPageDigest(notFound), 'b86e8cfb681ca1cb6710c6ffb5121f1775a5551fe38c043333dcef92570b0337', 'English 404 differs from the baseline at 801cba8.');
+  if (snapshot.fingerprint === '37e68f40162461019a52b3b7cfcb16039219426e26c6488da08759527475a146') {
+    assert.equal(englishPageDigest(home, true), '69bbf28aec285815ed4462f6146cd3130bf9695621d44953f142bd1679c6ef43', 'English release display differs from the baseline at 801cba8.');
+  }
 }
 
 const pages = await Promise.all(locales.map(async (locale) => {
@@ -43,6 +46,7 @@ const pages = await Promise.all(locales.map(async (locale) => {
 const findIds = (html) => [...html.matchAll(/\sid="([^"]+)"/g)].map(([, id]) => id);
 const findSections = (html) => [...html.matchAll(/<section\b[^>]*\bid="([^"]+)"/g)].map(([, id]) => id);
 const findPackages = (html) => [...html.matchAll(/<a\b(?=[^>]*class="package-link\b)[^>]*\bhref="([^"]+)"/g)].map(([, href]) => href);
+const structuredData = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
 const byPath = new Map(pages.map(({ path, html }) => [path, new Set(findIds(html))]));
 const languages = [...locales, 'x-default'];
 const attributes = (htmlTags, ...names) => htmlTags.map(([tag]) => names.map((name) => tag.match(new RegExp(`\\s${name}="([^"]+)"`))?.[1]));
@@ -62,10 +66,16 @@ for (const { locale, path, html, error } of pages) {
   }
   if (locale !== defaultLocale) {
     assert.match(html, new RegExp(`<meta property="og:locale" content="${localeInfo[locale].ogLocale}"`));
-    for (const name of ['description', 'twitter:title', 'twitter:description']) {
-      const selector = new RegExp(`<meta name="${name}" content="([^"]+)"`);
+    assert.notEqual(html.match(/<title>([^<]+)<\/title>/)?.[1], home.match(/<title>([^<]+)<\/title>/)?.[1], `${locale}: page title`);
+    for (const name of ['description', 'twitter:title', 'twitter:description', 'og:title', 'og:description']) {
+      const key = name.startsWith('og:') ? 'property' : 'name';
+      const selector = new RegExp(`<meta ${key}="${name}" content="([^"]+)"`);
       assert.ok(html.match(selector)?.[1] && html.match(selector)?.[1] !== home.match(selector)?.[1], `${locale}: ${name}`);
     }
+    const data = structuredData(html);
+    assert.equal(data.inLanguage, locale);
+    assert.equal(data.url, new URL(path, site).href);
+    assert.notEqual(data.description, structuredData(home).description);
   }
 }
 
@@ -90,4 +100,5 @@ for (const { path: pagePath, html: homePage, error } of pages) for (const html o
 await Promise.all([...assets].map(async (path) => {
   assert.ok((await stat(new URL(path, dist))).isFile(), `Missing static artifact file: ${path}`);
 }));
-console.log(`Verified ${pages.length * 2} pages, English parity, crawler files, release data and ${assets.size} referenced static files.`);
+console.log(`Verified ${pages.length * 2} pages, crawler files, release data and ${assets.size} referenced static files.`);
+console.log(baselineContent ? 'Verified English HTML against 801cba8.' : 'English editorial input differs from 801cba8.');
