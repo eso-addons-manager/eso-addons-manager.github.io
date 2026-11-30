@@ -1,0 +1,6 @@
+{
+  "languageLabel": "Langue du site",
+  "notFoundTitle": "Page introuvable",
+  "notFoundDescription": "La page demandée est introuvable sur le site {brand}.",
+  "notFoundHome": "Revenir à l’accueil"
+}

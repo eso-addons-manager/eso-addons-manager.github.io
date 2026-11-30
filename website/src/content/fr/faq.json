@@ -1,0 +1,78 @@
+{
+  "title": "Questions fréquentes",
+  "subtitle": "Les réponses à vos questions sur l’installation, la configuration, les mises à jour et le dépannage.",
+  "items": [
+    {
+      "question": "Qu’est-ce qu’ESO Addons Manager ?",
+      "answer": "Une application de bureau libre et gratuite qui permet d’installer, de mettre à jour et de supprimer les addons de The Elder Scrolls Online. C’est une solution autonome qui peut remplacer Minion."
+    },
+    {
+      "question": "ESO Addons Manager est-il gratuit ?",
+      "answer": "Oui. L’application est distribuée sous licence MIT. Son code source et les versions publiées sont disponibles sur GitHub."
+    },
+    {
+      "question": "Quels systèmes sont pris en charge ?",
+      "answer": "Windows x64, macOS sur Apple Silicon (ARM64) et Linux x86-64."
+    },
+    {
+      "question": "Comment installer l’application ?",
+      "answer": "Choisissez le programme d’installation, le paquet Linux ou l’archive ZIP autonome adapté à votre système. Consultez la section Téléchargement et la première étape de Premiers pas."
+    },
+    {
+      "question": "La synchronisation supprime-t-elle des fichiers de mon dossier AddOns ?",
+      "answer": "Oui. L’application supprime du dossier choisi les fichiers et addons qu’elle ne gère pas. Sauvegardez le dossier et analysez-le avant de synchroniser."
+    },
+    {
+      "question": "Comment ajouter mes addons existants au gestionnaire ?",
+      "answer": "Sélectionnez le dossier AddOns du jeu puis choisissez « Oui, analyser » à l’invite. Vous pouvez aussi passer par ☰ → « Dossier AddOns » → « Analyser ». Vérifiez les addons reconnus avant de synchroniser."
+    },
+    {
+      "question": "Que fait l’option « Synchroniser au démarrage » ?",
+      "answer": "Elle lance la synchronisation à l’ouverture de l’application. Analysez les addons ajoutés en dehors du gestionnaire avant la prochaine synchronisation automatique, qui peut les supprimer."
+    },
+    {
+      "question": "Comment les dépendances sont-elles gérées ?",
+      "answer": "Le gestionnaire installe, met à jour et supprime les bibliothèques selon les besoins. S’il vous demande d’en choisir une, les options conseillées portent la mention « Recommandé ». Le choix est mémorisé. Vous pouvez le modifier ou revenir au mode automatique dans l’onglet « Bibliothèques »."
+    },
+    {
+      "question": "Comment actualiser les prix de Tamriel Trade Centre ?",
+      "answer": "Si TTC est installé, le gestionnaire peut actualiser ses tables de prix pendant la synchronisation. Activez l’option et choisissez Europe ou Amérique dans ☰ → « Prix TTC »."
+    },
+    {
+      "question": "À quoi servent les exclusions et les correctifs ?",
+      "answer": "Les exclusions protègent les fichiers concernés de la suppression. Les correctifs réappliquent des règles de recherche et de remplacement à chaque synchronisation. Des exclusions intégrées couvrent TTC et HarvestMap-Data lorsqu’ils sont installés. Vous pouvez ajouter vos propres expressions régulières."
+    },
+    {
+      "question": "Puis-je utiliser des addons personnalisés au format ZIP ?",
+      "answer": "Oui. Placez le ZIP dans le dossier accessible via ☰ → « Dossiers de l’application » → « Addons personnalisés ». La synchronisation extrait l’archive dans AddOns et résout ses dépendances."
+    },
+    {
+      "question": "Quelles langues sont disponibles dans l’application ?",
+      "answer": "L’anglais, le français, l’allemand, l’espagnol, le russe et l’ukrainien. L’application peut suivre la langue du système. Vous pouvez aussi choisir la langue dans l’application."
+    },
+    {
+      "question": "Comment mettre à jour l’application ?",
+      "answer": "L’application peut rechercher une nouvelle version et ouvrir la page de téléchargement. Téléchargez et installez vous-même la mise à jour. Dans ☰ → « Mises à jour », choisissez « Vérifier maintenant » ou modifiez l’option « Vérifier au démarrage »."
+    },
+    {
+      "question": "Puis-je encore utiliser ESO Addons Updater ?",
+      "answer": "Si vous l’utilisez déjà, il peut continuer à mettre à jour et à lancer le gestionnaire. Pour une nouvelle installation, téléchargez directement le gestionnaire."
+    },
+    {
+      "question": "Où trouver les paramètres, le cache et les journaux ?",
+      "answer": "Dans ☰ → « Dossiers de l’application », choisissez « Configuration », « Cache de l’application » ou « Addons personnalisés ». Pour les journaux enregistrés, utilisez ☰ → « Journal » → « Ouvrir le dossier »."
+    },
+    {
+      "question": "Pourquoi Windows SmartScreen affiche-t-il un avertissement ?",
+      "answer": "L’application n’est pas signée. Avant de l’ouvrir, vérifiez que le fichier provient de la publication originale sur GitHub et comparez son empreinte. Si vous souhaitez continuer, choisissez « Informations complémentaires » puis « Exécuter quand même »."
+    },
+    {
+      "question": "Comment vérifier un téléchargement ?",
+      "answer": "Calculez l’empreinte SHA-256 du fichier et comparez-la avec l’entrée correspondante dans SHA256SUMS, fourni avec la même version."
+    },
+    {
+      "question": "Comment signaler un problème avec l’application ?",
+      "answer": "Ouvrez ☰ → « Assistance » → « Signaler un problème ». Décrivez le problème et choisissez les données de diagnostic à joindre. La section Assistance renvoie également au suivi public des problèmes sur GitHub."
+    }
+  ]
+}

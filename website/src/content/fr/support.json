@@ -1,0 +1,31 @@
+{
+  "title": "Assistance",
+  "subtitle": "Obtenez de l’aide pour l’application ou signalez un problème sur ce site.",
+  "channels": [
+    {
+      "label": "Assistance pour l’application",
+      "description": "Dans l’application, ouvrez ☰ → « Assistance » → « Signaler un problème » pour choisir les pièces jointes et envoyer un rapport au développeur. Pour un signalement public, utilisez GitHub Issues.",
+      "linkLabel": "Signaler un problème avec l’application",
+      "url": "https://github.com/powerbq/eso-addons-manager/issues",
+      "icon": "alertCircle"
+    },
+    {
+      "label": "Assistance pour le site",
+      "description": "Signalez une information erronée, un problème d’accessibilité ou un lien cassé sur ce site de présentation.",
+      "linkLabel": "Signaler un problème sur le site",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io/issues",
+      "icon": "globe"
+    }
+  ],
+  "reportGuideTitle": "Rédiger un signalement utile",
+  "reportGuideIntro": "Un bon signalement aide les responsables du projet à reproduire et à corriger le problème. Indiquez, selon le cas :",
+  "reportGuideItems": [
+    "La version de l’application, le cas échéant",
+    "Le système d’exploitation",
+    "Une description du problème",
+    "Les étapes pour le reproduire",
+    "Le résultat attendu et le résultat observé",
+    "Les captures utiles ou les journaux disponibles via ☰ → « Journal » → « Ouvrir le dossier »"
+  ],
+  "privacyWarning": "Ne publiez aucun mot de passe, jeton d’accès ni renseignement personnel dans un signalement public."
+}
