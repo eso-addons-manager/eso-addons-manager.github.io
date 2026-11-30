@@ -1,0 +1,18 @@
+{
+  "header": {
+    "brandName": "ESO Addons Manager",
+    "openMenu": "Відкрити меню",
+    "closeMenu": "Закрити меню",
+    "primaryLabel": "Основна навігація"
+  },
+  "nav": {
+    "features": "Можливості",
+    "screenshots": "Скриншоти",
+    "download": "Завантаження",
+    "gettingStarted": "Початок роботи",
+    "roadmap": "Плани",
+    "faq": "Запитання",
+    "support": "Підтримка"
+  },
+  "skipToContent": "Перейти до вмісту"
+}

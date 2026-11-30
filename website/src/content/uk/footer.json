@@ -1,0 +1,37 @@
+{
+  "tagline": "Керуйте аддонами без зайвих клопотів.",
+  "disclaimerTitle": "Про незалежність проєкту",
+  "disclaimerBody": "Цей незалежний сайт представляє ESO Addons Manager. Настільний застосунок підтримує powerbq.",
+  "notAffiliated": "Сайт не пов’язаний із ZeniMax Media Inc. або Bethesda Softworks. Ці компанії його не схвалюють і не спонсорують. The Elder Scrolls Online і пов’язані торговельні марки належать їхнім власникам.",
+  "sections": "Розділи",
+  "resourcesTitle": "Ресурси",
+  "links": [
+    {
+      "label": "Репозиторій застосунку",
+      "url": "https://github.com/powerbq/eso-addons-manager",
+      "icon": "gitBranch"
+    },
+    {
+      "label": "Випуски застосунку",
+      "url": "https://github.com/powerbq/eso-addons-manager/releases",
+      "icon": "github"
+    },
+    {
+      "label": "Ліцензія застосунку (MIT)",
+      "url": "https://github.com/powerbq/eso-addons-manager/blob/v0.4.0/LICENSE",
+      "icon": "fileText"
+    },
+    {
+      "label": "Репозиторій сайту",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io",
+      "icon": "globe"
+    },
+    {
+      "label": "Ліцензія сайту (MIT)",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io/blob/main/LICENSE",
+      "icon": "fileText"
+    }
+  ],
+  "license": "Ліцензія MIT",
+  "copyright": "Учасники проєкту сайту ESO Addons Manager"
+}
