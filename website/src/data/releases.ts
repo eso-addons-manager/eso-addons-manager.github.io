@@ -1,5 +1,6 @@
 import { z } from 'astro/zod';
 import { APP_RELEASES_URL } from './links.ts';
+import { defaultLocale, type Locale } from './locales.ts';
 
 const packageFormats = {
   'pkg.tar.zst': 'linux',
@@ -174,21 +175,31 @@ export function classifyRelease(data: ReleaseData): Release {
   return { ...data, platforms, checksums, otherFiles };
 }
 
-const releaseDate = new Intl.DateTimeFormat('en-US', {
+const releaseDate = (locale: Locale) => new Intl.DateTimeFormat(locale === defaultLocale ? 'en-US' : locale, {
   year: 'numeric',
   month: 'long',
   day: 'numeric',
   timeZone: 'Europe/Kyiv',
 });
 
-export function formatDate(date: string): string {
-  return releaseDate.format(new Date(date));
+export function formatDate(date: string, locale: Locale = defaultLocale): string {
+  return releaseDate(locale).format(new Date(date));
 }
 
-export function formatFileSize(bytes: number): string {
+export function formatFileSize(bytes: number, locale: Locale = defaultLocale): string {
   if (bytes <= 0) return '—';
   const units = ['B', 'KB', 'MB', 'GB'];
   const index = Math.min(Math.floor(Math.log(bytes) / Math.log(1024)), units.length - 1);
   const size = bytes / Math.pow(1024, index);
-  return `${size.toFixed(index === 0 ? 0 : 1)} ${units[index]}`;
+  const digits = index === 0 ? 0 : 1;
+  if (locale !== defaultLocale) {
+    const localizedUnits = ['byte', 'kilobyte', 'megabyte', 'gigabyte'];
+    return new Intl.NumberFormat(locale, {
+      style: 'unit',
+      unit: localizedUnits[index],
+      minimumFractionDigits: digits,
+      maximumFractionDigits: digits,
+    }).format(size);
+  }
+  return `${size.toFixed(digits)} ${units[index]}`;
 }

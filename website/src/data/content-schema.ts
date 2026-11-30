@@ -22,6 +22,13 @@ export const gettingStartedStepSchema = z.strictObject({
   emphasis: z.boolean(),
 });
 
+export const siteUiSchema = z.strictObject({
+  languageLabel: text,
+  notFoundTitle: text,
+  notFoundDescription: text,
+  notFoundHome: text,
+});
+
 export const editorialContentSchema = z.strictObject({
   seo: z.strictObject({
     title: text,

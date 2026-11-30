@@ -1,21 +1,28 @@
 ---
 import Navigation from './Navigation.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
 import Brand from '../ui/Brand.astro';
 import type { NavLink } from '../../data/navigation';
 import type { SiteContent } from '../../data/types';
+import { localePath, locales, type Locale } from '../../data/locales';
 
 interface Props {
   content: SiteContent['header'];
   links: NavLink[];
+  locale: Locale;
+  languageLabel: string;
 }
 
-const { content, links } = Astro.props;
+const { content, links, locale, languageLabel } = Astro.props;
 ---
 
 <header>
   <div class="container-page header-content">
-    <a href="/#hero"><Brand name={content.brandName} /></a>
-    <Navigation links={links} label={content.primaryLabel} openMenu={content.openMenu} closeMenu={content.closeMenu} />
+    <a href={`${localePath(locale)}#hero`}><Brand name={content.brandName} /></a>
+    <div class="header-actions">
+      <Navigation links={links} label={content.primaryLabel} openMenu={content.openMenu} closeMenu={content.closeMenu} />
+      {locales.length > 1 && <LanguageSwitcher locale={locale} label={languageLabel} />}
+    </div>
   </div>
 </header>
 
@@ -37,9 +44,24 @@ const { content, links } = Astro.props;
   }
 
   .header-content,
+  .header-actions,
   .header-content > a {
     display: flex;
     align-items: center;
+  }
+
+  .header-actions {
+    gap: var(--space-2);
+  }
+
+  @media (max-width: 399px) {
+    .header-content {
+      gap: var(--space-1);
+    }
+
+    .header-actions {
+      gap: var(--space-1);
+    }
   }
 
   .header-content {

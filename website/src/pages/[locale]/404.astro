@@ -1,0 +1,9 @@
+---
+import NotFoundPage from '../../components/NotFoundPage.astro';
+import { localizedPaths } from '../../data/locales';
+
+export const getStaticPaths = localizedPaths;
+const { locale } = Astro.params;
+---
+
+<NotFoundPage locale={locale} />

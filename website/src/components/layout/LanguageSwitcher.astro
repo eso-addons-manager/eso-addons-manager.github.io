@@ -1,0 +1,120 @@
+---
+import Icon from '../ui/Icon.astro';
+import { localeInfo, localePath, locales, type Locale } from '../../data/locales';
+
+interface Props {
+  locale: Locale;
+  label: string;
+}
+
+const { locale, label } = Astro.props;
+---
+
+<details class="languages" data-language-switcher>
+  <summary>
+    <span class="screen-reader">{label}: </span>
+    <span lang={locale}>{localeInfo[locale].name}</span>
+    <Icon name="chevronDown" size={14} />
+  </summary>
+  <ul role="list">
+    {locales.map((language) => (
+      <li>
+        <a href={localePath(language)} hreflang={language} lang={language} aria-current={language === locale ? 'true' : undefined}>
+          {localeInfo[language].name}
+        </a>
+      </li>
+    ))}
+  </ul>
+</details>
+
+<script>
+  const switcher = document.querySelector<HTMLDetailsElement>('[data-language-switcher]');
+  const summary = switcher?.querySelector('summary');
+
+  if (switcher && summary) {
+    const links = [...switcher.querySelectorAll<HTMLAnchorElement>('a[hreflang]')];
+    const ids = new Set([...document.querySelectorAll('main[id], main > section[id]')].map(({ id }) => `#${id}`));
+    const updateLinks = () => {
+      const { hash } = window.location;
+      for (const link of links) link.hash = ids.has(hash) ? hash : '';
+    };
+
+    updateLinks();
+    window.addEventListener('hashchange', updateLinks);
+    window.addEventListener('pageshow', updateLinks);
+
+    switcher.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && switcher.open) {
+        event.preventDefault();
+        switcher.open = false;
+        summary.focus();
+      }
+    });
+
+    const dismissOutside = (event: Event) => {
+      if (switcher.open && event.target instanceof Node && !switcher.contains(event.target)) switcher.open = false;
+    };
+
+    document.addEventListener('pointerdown', dismissOutside);
+    document.addEventListener('focusin', dismissOutside);
+  }
+</script>
+
+<style>
+  .languages {
+    position: relative;
+    font-size: var(--font-size-sm);
+    white-space: nowrap;
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-2);
+    border: var(--border-default);
+    border-radius: var(--radius-md);
+    color: var(--color-bronze);
+    list-style: none;
+    cursor: pointer;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .screen-reader {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  ul {
+    position: absolute;
+    z-index: var(--z-overlay);
+    inset-block-start: calc(100% + var(--space-2));
+    inset-inline-end: 0;
+    min-width: 9rem;
+    max-height: calc(100dvh - var(--header-height) - var(--space-3));
+    overflow-y: auto;
+    padding: var(--space-1);
+    border: var(--border-default);
+    border-radius: var(--radius-md);
+    background: var(--color-section);
+    box-shadow: var(--shadow-lg);
+  }
+
+  a {
+    display: block;
+    padding: var(--space-2);
+    border-radius: var(--radius-md);
+    color: var(--color-text-muted);
+  }
+
+  a:hover,
+  a[aria-current] {
+    color: var(--color-bronze);
+  }
+</style>

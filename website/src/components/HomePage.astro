@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from './layout/Header.astro';
+import Footer from './layout/Footer.astro';
+import Hero from './sections/Hero.astro';
+import Features from './sections/Features.astro';
+import Screenshots from './sections/Screenshots.astro';
+import Download from './sections/Download.astro';
+import GettingStarted from './sections/GettingStarted.astro';
+import Roadmap from './sections/Roadmap.astro';
+import FAQ from './sections/FAQ.astro';
+import Support from './sections/Support.astro';
+import { loadSiteContent } from '../data/site-content';
+import { navigation } from '../data/navigation';
+import { getReleaseSnapshot } from '../data/github';
+import { classifyRelease } from '../data/releases';
+import { defaultLocale, localePath, type Locale } from '../data/locales';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const [content, { snapshot }] = await Promise.all([loadSiteContent(locale), getReleaseSnapshot()]);
+const nav = navigation(content.nav, locale);
+const latest = snapshot.release ? classifyRelease(snapshot.release) : null;
+const software = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: content.header.brandName,
+  description: content.meta.description,
+  url: new URL(localePath(locale), Astro.site).href,
+  image: new URL(content.meta.socialImage.src, Astro.site).href,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: content.download.platforms.map(({ name }) => name).join(', '),
+  offers: { '@type': 'Offer', price: 0 },
+  softwareVersion: latest?.tag,
+  ...(locale !== defaultLocale && { inLanguage: locale }),
+};
+const softwareJson = JSON.stringify(software).replaceAll('<', '\\u003c');
+---
+
+<BaseLayout meta={content.meta} skipToContent={content.skipToContent} locale={locale}>
+  <script slot="head" is:inline type="application/ld+json" set:html={softwareJson}></script>
+  <Header slot="header" content={content.header} links={nav.primary} locale={locale} languageLabel={content.ui.languageLabel} />
+  <Hero content={content.hero} notice={content.notice} />
+  <Features content={content.features} />
+  <Screenshots content={content.screenshots} />
+  <Download content={content.download} latest={latest} locale={locale} />
+  <GettingStarted content={content.gettingStarted} />
+  <Roadmap content={content.roadmap} />
+  <FAQ content={content.faq} />
+  <Support content={content.support} />
+  <Footer slot="footer" content={content.footer} brandName={content.header.brandName} sections={nav.footer} />
+</BaseLayout>
