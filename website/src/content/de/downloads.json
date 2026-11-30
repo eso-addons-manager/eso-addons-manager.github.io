@@ -1,0 +1,43 @@
+{
+  "title": "Downloads",
+  "subtitle": "Wählen Sie das Paket für Ihr System oder das eigenständige ZIP-Archiv. Die Dateien stammen aus der Originalveröffentlichung auf GitHub.",
+  "fallbackLink": "Versionen auf GitHub öffnen",
+  "releaseLink": "Version auf GitHub (Hinweise in Originalsprache)",
+  "checksumNote": "Vergleichen Sie den SHA-256-Hash der heruntergeladenen Datei mit dem passenden Eintrag in SHA256SUMS aus derselben Veröffentlichung.",
+  "latestVersion": "Stabile Version",
+  "publishedOn": "Veröffentlicht am",
+  "noReleaseAvailable": "Aktuelle Downloads finden Sie unter Releases auf GitHub.",
+  "noPackagesAvailable": "Für diese Plattform enthält die aktuelle Version keine Pakete.",
+  "noCompatiblePackages": "Für die aufgeführten Plattformen enthält die aktuelle Version keine Pakete.",
+  "checksumsLabel": "Prüfsummen",
+  "unclassifiedAssets": "Weitere Dateien",
+  "packageLabels": {
+    "exe": "Installationsprogramm (EXE)",
+    "zip": "Eigenständiges Archiv (ZIP)",
+    "dmg": "Datenträgerabbild (DMG)",
+    "appimage": "AppImage",
+    "deb": "Debian-Paket (DEB)",
+    "rpm": "RPM",
+    "pkgTarZst": "Arch-Paket (pkg.tar.zst)"
+  },
+  "platforms": [
+    {
+      "name": "Windows",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Für Windows x64 stehen das Installationsprogramm und ein eigenständiges ZIP-Archiv zur Verfügung. Die Anwendung ist nicht signiert. Windows SmartScreen kann daher vor einem unbekannten Herausgeber warnen."
+    },
+    {
+      "name": "macOS",
+      "detail": "Apple Silicon ARM64",
+      "architecture": "ARM64",
+      "note": "Für macOS ist ein Apple-Silicon-Chip (ARM64) erforderlich. Wählen Sie das DMG-Abbild oder das eigenständige ZIP-Archiv."
+    },
+    {
+      "name": "Linux",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Wählen Sie unter Linux x86-64 das passende DEB-, RPM- oder Arch-Paket für Ihre Distribution. Alternativ können Sie das AppImage oder das eigenständige ZIP-Archiv verwenden."
+    }
+  ]
+}

@@ -89,7 +89,7 @@ content:
     type: file
     path: website/src/content/en/homepage.json
     format: json
-    fields:
+    fields: &homepage_fields
       - name: hero
         label: Hero
         type: object
@@ -125,7 +125,7 @@ content:
     type: file
     path: website/src/content/en/navigation.json
     format: json
-    fields:
+    fields: &navigation_fields
       - name: header
         label: Header
         type: object
@@ -155,7 +155,7 @@ content:
     type: file
     path: website/src/content/en/features.json
     format: json
-    fields:
+    fields: &features_fields
       - { name: title, component: sectionTitle }
       - { name: subtitle, component: sectionIntro }
       - name: items
@@ -173,7 +173,7 @@ content:
     type: file
     path: website/src/content/en/screenshots.json
     format: json
-    fields:
+    fields: &screenshots_fields
       - { name: title, component: sectionTitle }
       - { name: subtitle, component: sectionIntro }
       - { name: viewFullSize, label: Accessible full-size link label, type: string, required: true }
@@ -193,7 +193,7 @@ content:
     type: file
     path: website/src/content/en/downloads.json
     format: json
-    fields:
+    fields: &downloads_fields
       - { name: title, component: sectionTitle }
       - { name: subtitle, component: sectionIntro }
       - name: platforms
@@ -247,7 +247,7 @@ content:
         type: file
         path: website/src/content/en/getting-started.json
         format: json
-        fields:
+        fields: &getting_started_fields
           - { name: title, component: sectionTitle }
           - { name: subtitle, component: sectionIntro }
       - name: setup-steps
@@ -257,13 +257,13 @@ content:
         format: yaml-frontmatter
         filename: '{primary}.md'
         subfolders: false
-        operations: { create: true, rename: false, delete: true }
-        view:
+        operations: &setup_operations { create: true, rename: false, delete: true }
+        view: &setup_view
           fields: [order, title]
           primary: title
           sort: [order, title]
           default: { sort: order, order: asc }
-        fields:
+        fields: &setup_steps_fields
           - { name: title, label: Step title, type: string, required: true }
           - name: order
             label: Step order
@@ -286,7 +286,7 @@ content:
     type: file
     path: website/src/content/en/roadmap.json
     format: json
-    fields:
+    fields: &roadmap_fields
       - { name: title, component: sectionTitle }
       - { name: subtitle, component: sectionIntro }
       - { name: plannedBadge, label: Planned badge label, type: string, required: true }
@@ -310,7 +310,7 @@ content:
     type: file
     path: website/src/content/en/faq.json
     format: json
-    fields:
+    fields: &faq_fields
       - { name: title, component: sectionTitle }
       - { name: subtitle, component: sectionIntro }
       - name: items
@@ -327,7 +327,7 @@ content:
     type: file
     path: website/src/content/en/support.json
     format: json
-    fields:
+    fields: &support_fields
       - { name: title, component: sectionTitle }
       - { name: subtitle, component: sectionIntro }
       - name: channels
@@ -351,7 +351,7 @@ content:
     type: file
     path: website/src/content/en/footer.json
     format: json
-    fields:
+    fields: &footer_fields
       - { name: tagline, label: Site summary, type: text, required: true }
       - { name: disclaimerTitle, label: Disclaimer title, type: string, required: true }
       - { name: disclaimerBody, label: Disclaimer text, type: text, required: true }
@@ -375,7 +375,7 @@ content:
     type: file
     path: website/src/content/en/seo.json
     format: json
-    fields:
+    fields: &seo_fields
       - { name: title, label: Page title, type: string, required: true }
       - { name: description, label: Meta description, type: text, required: true }
       - { name: author, label: Author, type: string, required: true }
@@ -400,3 +400,359 @@ content:
             options: { media: brand }
           - { name: width, label: Width in pixels, component: positiveInteger }
           - { name: height, label: Height in pixels, component: positiveInteger }
+
+  - name: locale-fr
+    label: Français
+    type: group
+    items:
+      - name: fr-homepage
+        label: "Accueil"
+        type: file
+        path: website/src/content/fr/homepage.json
+        format: json
+        fields: *homepage_fields
+      - name: fr-navigation
+        label: "Navigation"
+        type: file
+        path: website/src/content/fr/navigation.json
+        format: json
+        fields: *navigation_fields
+      - name: fr-features
+        label: "Fonctionnalités"
+        type: file
+        path: website/src/content/fr/features.json
+        format: json
+        fields: *features_fields
+      - name: fr-screenshots
+        label: "Captures d’écran"
+        type: file
+        path: website/src/content/fr/screenshots.json
+        format: json
+        fields: *screenshots_fields
+      - name: fr-downloads
+        label: "Téléchargement"
+        type: file
+        path: website/src/content/fr/downloads.json
+        format: json
+        fields: *downloads_fields
+      - name: fr-getting-started
+        label: "Titre de Premiers pas"
+        type: file
+        path: website/src/content/fr/getting-started.json
+        format: json
+        fields: *getting_started_fields
+      - name: fr-setup-steps
+        label: "Étapes de Premiers pas"
+        type: collection
+        path: website/src/content/fr/getting-started
+        format: yaml-frontmatter
+        filename: '{primary}.md'
+        subfolders: false
+        operations: *setup_operations
+        view: *setup_view
+        fields: *setup_steps_fields
+      - name: fr-roadmap
+        label: "Feuille de route"
+        type: file
+        path: website/src/content/fr/roadmap.json
+        format: json
+        fields: *roadmap_fields
+      - name: fr-faq
+        label: "Questions fréquentes"
+        type: file
+        path: website/src/content/fr/faq.json
+        format: json
+        fields: *faq_fields
+      - name: fr-support
+        label: "Assistance"
+        type: file
+        path: website/src/content/fr/support.json
+        format: json
+        fields: *support_fields
+      - name: fr-footer
+        label: "Pied de page"
+        type: file
+        path: website/src/content/fr/footer.json
+        format: json
+        fields: *footer_fields
+      - name: fr-seo
+        label: "Métadonnées"
+        type: file
+        path: website/src/content/fr/seo.json
+        format: json
+        fields: *seo_fields
+      - name: fr-ui
+        label: "Langue et page 404"
+        type: file
+        path: website/src/content/fr/ui.json
+        format: json
+        fields: &ui_fields
+          - { name: languageLabel, label: Accessible site language label, type: string, required: true }
+          - { name: notFoundTitle, label: Page 404 heading, type: string, required: true }
+          - name: notFoundDescription
+            label: Page 404 meta description
+            description: Use {brand} to include the website name.
+            type: text
+            required: true
+          - { name: notFoundHome, label: Homepage link on page 404, type: string, required: true }
+
+  - name: locale-de
+    label: Deutsch
+    type: group
+    items:
+      - name: de-homepage
+        label: "Startseite"
+        type: file
+        path: website/src/content/de/homepage.json
+        format: json
+        fields: *homepage_fields
+      - name: de-navigation
+        label: "Navigation"
+        type: file
+        path: website/src/content/de/navigation.json
+        format: json
+        fields: *navigation_fields
+      - name: de-features
+        label: "Funktionen"
+        type: file
+        path: website/src/content/de/features.json
+        format: json
+        fields: *features_fields
+      - name: de-screenshots
+        label: "Bildschirmfotos"
+        type: file
+        path: website/src/content/de/screenshots.json
+        format: json
+        fields: *screenshots_fields
+      - name: de-downloads
+        label: "Downloads"
+        type: file
+        path: website/src/content/de/downloads.json
+        format: json
+        fields: *downloads_fields
+      - name: de-getting-started
+        label: "Überschrift für Erste Schritte"
+        type: file
+        path: website/src/content/de/getting-started.json
+        format: json
+        fields: *getting_started_fields
+      - name: de-setup-steps
+        label: "Einrichtungsschritte"
+        type: collection
+        path: website/src/content/de/getting-started
+        format: yaml-frontmatter
+        filename: '{primary}.md'
+        subfolders: false
+        operations: *setup_operations
+        view: *setup_view
+        fields: *setup_steps_fields
+      - name: de-roadmap
+        label: "Ausblick"
+        type: file
+        path: website/src/content/de/roadmap.json
+        format: json
+        fields: *roadmap_fields
+      - name: de-faq
+        label: "Häufig gestellte Fragen"
+        type: file
+        path: website/src/content/de/faq.json
+        format: json
+        fields: *faq_fields
+      - name: de-support
+        label: "Hilfe"
+        type: file
+        path: website/src/content/de/support.json
+        format: json
+        fields: *support_fields
+      - name: de-footer
+        label: "Fußzeile"
+        type: file
+        path: website/src/content/de/footer.json
+        format: json
+        fields: *footer_fields
+      - name: de-seo
+        label: "Metadaten"
+        type: file
+        path: website/src/content/de/seo.json
+        format: json
+        fields: *seo_fields
+      - name: de-ui
+        label: "Sprache und 404-Seite"
+        type: file
+        path: website/src/content/de/ui.json
+        format: json
+        fields: *ui_fields
+
+  - name: locale-es
+    label: Español
+    type: group
+    items:
+      - name: es-homepage
+        label: "Inicio"
+        type: file
+        path: website/src/content/es/homepage.json
+        format: json
+        fields: *homepage_fields
+      - name: es-navigation
+        label: "Navegación"
+        type: file
+        path: website/src/content/es/navigation.json
+        format: json
+        fields: *navigation_fields
+      - name: es-features
+        label: "Funciones"
+        type: file
+        path: website/src/content/es/features.json
+        format: json
+        fields: *features_fields
+      - name: es-screenshots
+        label: "Capturas de pantalla"
+        type: file
+        path: website/src/content/es/screenshots.json
+        format: json
+        fields: *screenshots_fields
+      - name: es-downloads
+        label: "Descargas"
+        type: file
+        path: website/src/content/es/downloads.json
+        format: json
+        fields: *downloads_fields
+      - name: es-getting-started
+        label: "Título de Primeros pasos"
+        type: file
+        path: website/src/content/es/getting-started.json
+        format: json
+        fields: *getting_started_fields
+      - name: es-setup-steps
+        label: "Pasos de configuración"
+        type: collection
+        path: website/src/content/es/getting-started
+        format: yaml-frontmatter
+        filename: '{primary}.md'
+        subfolders: false
+        operations: *setup_operations
+        view: *setup_view
+        fields: *setup_steps_fields
+      - name: es-roadmap
+        label: "Hoja de ruta"
+        type: file
+        path: website/src/content/es/roadmap.json
+        format: json
+        fields: *roadmap_fields
+      - name: es-faq
+        label: "Preguntas frecuentes"
+        type: file
+        path: website/src/content/es/faq.json
+        format: json
+        fields: *faq_fields
+      - name: es-support
+        label: "Ayuda"
+        type: file
+        path: website/src/content/es/support.json
+        format: json
+        fields: *support_fields
+      - name: es-footer
+        label: "Pie de página"
+        type: file
+        path: website/src/content/es/footer.json
+        format: json
+        fields: *footer_fields
+      - name: es-seo
+        label: "Metadatos"
+        type: file
+        path: website/src/content/es/seo.json
+        format: json
+        fields: *seo_fields
+      - name: es-ui
+        label: "Idioma y página 404"
+        type: file
+        path: website/src/content/es/ui.json
+        format: json
+        fields: *ui_fields
+
+  - name: locale-uk
+    label: Українська
+    type: group
+    items:
+      - name: uk-homepage
+        label: "Головна"
+        type: file
+        path: website/src/content/uk/homepage.json
+        format: json
+        fields: *homepage_fields
+      - name: uk-navigation
+        label: "Навігація"
+        type: file
+        path: website/src/content/uk/navigation.json
+        format: json
+        fields: *navigation_fields
+      - name: uk-features
+        label: "Можливості"
+        type: file
+        path: website/src/content/uk/features.json
+        format: json
+        fields: *features_fields
+      - name: uk-screenshots
+        label: "Скриншоти"
+        type: file
+        path: website/src/content/uk/screenshots.json
+        format: json
+        fields: *screenshots_fields
+      - name: uk-downloads
+        label: "Завантаження"
+        type: file
+        path: website/src/content/uk/downloads.json
+        format: json
+        fields: *downloads_fields
+      - name: uk-getting-started
+        label: "Заголовок розділу «Початок роботи»"
+        type: file
+        path: website/src/content/uk/getting-started.json
+        format: json
+        fields: *getting_started_fields
+      - name: uk-setup-steps
+        label: "Кроки налаштування"
+        type: collection
+        path: website/src/content/uk/getting-started
+        format: yaml-frontmatter
+        filename: '{primary}.md'
+        subfolders: false
+        operations: *setup_operations
+        view: *setup_view
+        fields: *setup_steps_fields
+      - name: uk-roadmap
+        label: "Плани розвитку"
+        type: file
+        path: website/src/content/uk/roadmap.json
+        format: json
+        fields: *roadmap_fields
+      - name: uk-faq
+        label: "Поширені запитання"
+        type: file
+        path: website/src/content/uk/faq.json
+        format: json
+        fields: *faq_fields
+      - name: uk-support
+        label: "Підтримка"
+        type: file
+        path: website/src/content/uk/support.json
+        format: json
+        fields: *support_fields
+      - name: uk-footer
+        label: "Нижній колонтитул"
+        type: file
+        path: website/src/content/uk/footer.json
+        format: json
+        fields: *footer_fields
+      - name: uk-seo
+        label: "Метадані"
+        type: file
+        path: website/src/content/uk/seo.json
+        format: json
+        fields: *seo_fields
+      - name: uk-ui
+        label: "Мова й сторінка 404"
+        type: file
+        path: website/src/content/uk/ui.json
+        format: json
+        fields: *ui_fields

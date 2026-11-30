@@ -1,0 +1,37 @@
+{
+  "tagline": "Gestiona tus complementos con facilidad.",
+  "disclaimerTitle": "Aviso sobre el carácter independiente del proyecto",
+  "disclaimerBody": "Este sitio independiente presenta ESO Addons Manager. powerbq mantiene la aplicación de escritorio.",
+  "notAffiliated": "Este sitio no está afiliado a ZeniMax Media Inc. ni a Bethesda Softworks y no cuenta con su aprobación ni patrocinio. The Elder Scrolls Online y las marcas relacionadas pertenecen a sus respectivos titulares.",
+  "sections": "Secciones",
+  "resourcesTitle": "Recursos",
+  "links": [
+    {
+      "label": "Repositorio de la aplicación",
+      "url": "https://github.com/powerbq/eso-addons-manager",
+      "icon": "gitBranch"
+    },
+    {
+      "label": "Versiones de la aplicación",
+      "url": "https://github.com/powerbq/eso-addons-manager/releases",
+      "icon": "github"
+    },
+    {
+      "label": "Licencia de la aplicación (MIT)",
+      "url": "https://github.com/powerbq/eso-addons-manager/blob/v0.4.0/LICENSE",
+      "icon": "fileText"
+    },
+    {
+      "label": "Repositorio del sitio",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io",
+      "icon": "globe"
+    },
+    {
+      "label": "Licencia del sitio (MIT)",
+      "url": "https://github.com/eso-addons-manager/eso-addons-manager.github.io/blob/main/LICENSE",
+      "icon": "fileText"
+    }
+  ],
+  "license": "Licencia MIT",
+  "copyright": "Colaboradores del sitio de ESO Addons Manager"
+}

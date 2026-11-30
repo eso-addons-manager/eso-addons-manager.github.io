@@ -1,0 +1,18 @@
+{
+  "header": {
+    "brandName": "ESO Addons Manager",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "primaryLabel": "Navigation principale"
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "screenshots": "Captures d’écran",
+    "download": "Téléchargement",
+    "gettingStarted": "Premiers pas",
+    "roadmap": "Feuille de route",
+    "faq": "Questions fréquentes",
+    "support": "Assistance"
+  },
+  "skipToContent": "Aller au contenu"
+}

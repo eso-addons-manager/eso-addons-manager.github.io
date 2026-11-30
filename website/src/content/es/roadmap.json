@@ -1,0 +1,12 @@
+{
+  "title": "Hoja de ruta",
+  "subtitle": "Sigue las publicaciones en GitHub para conocer las funciones disponibles.",
+  "plannedBadge": "Sin confirmar",
+  "items": [
+    {
+      "title": "Importar y exportar complementos instalados",
+      "description": "La persona responsable de la aplicación aún debe confirmar la disponibilidad y los plazos.",
+      "status": "planned"
+    }
+  ]
+}

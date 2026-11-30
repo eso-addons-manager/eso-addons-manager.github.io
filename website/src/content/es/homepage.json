@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "eyebrow": "The Elder Scrolls Online",
+    "title": "ESO Addons Manager",
+    "subtitle": "Gestiona tus complementos con facilidad.",
+    "description": "Instala, actualiza y elimina complementos de ESO. Analiza tu instalación actual y deja que la aplicación gestione las bibliotecas que necesitan tus complementos.",
+    "viewDownloads": "Ver descargas",
+    "platformLabel": "Disponible para",
+    "screenshot": {
+      "src": "/screenshots/main-interface.webp",
+      "width": 1919,
+      "height": 1040,
+      "alt": "Catálogo de ESO Addons Manager con un complemento seleccionado, su descripción y las vistas en miniatura de sus capturas"
+    }
+  },
+  "notice": {
+    "title": "Aviso importante antes del primer uso",
+    "body": "Haz una copia de seguridad de tu carpeta AddOns antes del primer uso. Al sincronizar, el gestor elimina de la carpeta seleccionada los archivos y complementos que no gestiona. Elígela con cuidado.",
+    "bullets": [
+      "En ☰ → «Carpeta AddOns», usa «Elegir» o «Cambiar» para seleccionar la carpeta AddOns del juego.",
+      "Usa «Analizar» y revisa los complementos reconocidos antes de sincronizar por primera vez.",
+      "Mantén desactivada la opción «Sincronizar al iniciar» hasta terminar el análisis. La sincronización automática puede eliminar archivos añadidos fuera del gestor antes de que puedas analizarlos."
+    ]
+  }
+}

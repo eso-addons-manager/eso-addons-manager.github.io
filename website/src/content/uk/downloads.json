@@ -1,0 +1,43 @@
+{
+  "title": "Завантаження",
+  "subtitle": "Виберіть пакет для своєї системи або автономний ZIP-архів. Файли походять з оригінального випуску на GitHub.",
+  "fallbackLink": "Переглянути випуски на GitHub",
+  "releaseLink": "Випуск на GitHub (примітки мовою оригіналу)",
+  "checksumNote": "Порівняйте хеш SHA-256 завантаженого файла з відповідним записом у SHA256SUMS із того самого випуску.",
+  "latestVersion": "Стабільний випуск",
+  "publishedOn": "Опубліковано",
+  "noReleaseAvailable": "Актуальні завантаження доступні в розділі Releases на GitHub.",
+  "noPackagesAvailable": "В останньому випуску немає пакетів для цієї платформи.",
+  "noCompatiblePackages": "В останньому випуску немає пакетів для зазначених платформ.",
+  "checksumsLabel": "Контрольні суми",
+  "unclassifiedAssets": "Інші файли",
+  "packageLabels": {
+    "exe": "Інсталятор (EXE)",
+    "zip": "Автономний архів (ZIP)",
+    "dmg": "Образ диска (DMG)",
+    "appimage": "AppImage",
+    "deb": "Пакет Debian (DEB)",
+    "rpm": "RPM",
+    "pkgTarZst": "Пакет Arch (pkg.tar.zst)"
+  },
+  "platforms": [
+    {
+      "name": "Windows",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Для Windows x64 виберіть інсталятор або автономний ZIP-архів. Застосунок не підписано, тому Windows SmartScreen може попередити про невідомого видавця."
+    },
+    {
+      "name": "macOS",
+      "detail": "Apple Silicon ARM64",
+      "architecture": "ARM64",
+      "note": "Для macOS потрібен комп’ютер з Apple Silicon (ARM64). Виберіть образ DMG або автономний ZIP-архів."
+    },
+    {
+      "name": "Linux",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Для Linux x86-64 виберіть пакет DEB, RPM або пакет Arch для свого дистрибутива. Також можна скористатися AppImage або автономним ZIP-архівом."
+    }
+  ]
+}

@@ -1,22 +1,25 @@
 ---
 import '../styles/global.css';
 import type { SiteContent } from '../data/types';
+import { defaultLocale, localeInfo, localePath, locales, type Locale } from '../data/locales';
 
 interface Props {
   meta: SiteContent['meta'];
   skipToContent: string;
+  locale: Locale;
   indexable?: boolean;
 }
 
-const { meta, skipToContent, indexable = true } = Astro.props;
+const { meta, skipToContent, locale, indexable = true } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const multilingualHome = canonical.pathname === localePath(locale) && locales.length > 1;
 const socialImage = new URL(meta.socialImage.src, Astro.site);
 const socialTitle = meta.socialTitle ?? meta.title;
 const socialDescription = meta.socialDescription ?? meta.description;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={locale}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -25,6 +28,14 @@ const socialDescription = meta.socialDescription ?? meta.description;
     <meta name="author" content={meta.author} />
     <meta name="robots" content={indexable ? 'index, follow' : 'noindex, follow'} />
     {indexable && <link rel="canonical" href={canonical.href} />}
+    {indexable && multilingualHome && (
+      <>
+        {locales.map((language) => (
+          <link rel="alternate" hreflang={language} href={new URL(localePath(language), Astro.site).href} />
+        ))}
+        <link rel="alternate" hreflang="x-default" href={new URL(localePath(defaultLocale), Astro.site).href} />
+      </>
+    )}
     <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
     <link rel="icon" type="image/x-icon" href="/brand/favicon.ico" />
     <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
@@ -34,6 +45,7 @@ const socialDescription = meta.socialDescription ?? meta.description;
         <meta property="og:url" content={canonical.href} />
         <meta property="og:title" content={socialTitle} />
         <meta property="og:description" content={socialDescription} />
+        {locale !== defaultLocale && <meta property="og:locale" content={localeInfo[locale].ogLocale} />}
         <meta property="og:image" content={socialImage.href} />
         <meta property="og:image:width" content={meta.socialImage.width.toString()} />
         <meta property="og:image:height" content={meta.socialImage.height.toString()} />

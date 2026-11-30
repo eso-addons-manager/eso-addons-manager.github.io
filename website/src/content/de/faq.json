@@ -1,0 +1,78 @@
+{
+  "title": "Häufig gestellte Fragen",
+  "subtitle": "Antworten zur Installation, sicheren Einrichtung, Aktualisierung und Fehlersuche.",
+  "items": [
+    {
+      "question": "Was ist ESO Addons Manager?",
+      "answer": "Eine kostenlose Open-Source-Desktop-Anwendung für Addons in The Elder Scrolls Online. Sie ist eine eigenständige Alternative zu Minion und installiert, aktualisiert und entfernt Addons."
+    },
+    {
+      "question": "Ist ESO Addons Manager kostenlos?",
+      "answer": "Ja. Die Anwendung steht unter der MIT-Lizenz. Quellcode und veröffentlichte Versionen finden Sie auf GitHub."
+    },
+    {
+      "question": "Welche Systeme werden unterstützt?",
+      "answer": "Windows x64, macOS mit Apple Silicon (ARM64) und Linux x86-64."
+    },
+    {
+      "question": "Wie installiere ich die Anwendung?",
+      "answer": "Wählen Sie das Installationsprogramm, ein Linux-Paket oder ein eigenständiges ZIP-Archiv für Ihr System. Hinweise zur Installation finden Sie unter Downloads und im ersten Einrichtungsschritt."
+    },
+    {
+      "question": "Löscht die Synchronisierung Dateien aus meinem AddOns-Ordner?",
+      "answer": "Ja. Die Anwendung löscht nicht verwaltete Dateien und Addons aus dem ausgewählten Ordner. Sichern Sie den Ordner und scannen Sie vorhandene Addons vor der Synchronisierung."
+    },
+    {
+      "question": "Wie übernehme ich bereits vorhandene Addons?",
+      "answer": "Wählen Sie den AddOns-Ordner des Spiels und bestätigen Sie die Abfrage mit „Ja, scannen“. Alternativ verwenden Sie ☰ → „AddOns-Ordner“ → „Scannen“. Prüfen Sie die erkannten Addons vor der Synchronisierung."
+    },
+    {
+      "question": "Was bewirkt „Beim Start synchronisieren“?",
+      "answer": "Die Anwendung synchronisiert beim Öffnen. Scannen Sie extern hinzugefügte Addons vor der nächsten automatischen Synchronisierung, da diese die Addons sonst löschen kann."
+    },
+    {
+      "question": "Wie werden Abhängigkeiten verwaltet?",
+      "answer": "Die Anwendung installiert, aktualisiert und entfernt Bibliotheken nach Bedarf. Wenn Sie einen Anbieter wählen sollen, sind bevorzugte Optionen als „Empfohlen“ gekennzeichnet. Die Auswahl bleibt gespeichert und lässt sich unter „Bibliotheken“ ändern oder auf automatisch zurücksetzen."
+    },
+    {
+      "question": "Wie aktualisiere ich die Preise von Tamriel Trade Centre?",
+      "answer": "Wenn TTC installiert ist, kann die Anwendung beim Synchronisieren die Preistabellen aktualisieren. Aktivieren Sie die Option und wählen Sie Europa oder Amerika unter ☰ → „TTC-Preise“."
+    },
+    {
+      "question": "Was sind Ausschlüsse und Patches?",
+      "answer": "Ausschlüsse schützen passende Dateien vor dem Löschen. Patches wenden Regeln zum Suchen und Ersetzen bei der Synchronisierung an. Für TTC und HarvestMap-Data gelten bei der Installation integrierte Ausschlüsse. Eigene Regeln können Sie mit regulären Ausdrücken hinzufügen."
+    },
+    {
+      "question": "Kann ich eigene Addons als ZIP verwenden?",
+      "answer": "Ja. Legen Sie das Archiv im Ordner unter ☰ → „App-Ordner“ → „Eigene Addons“ ab. Bei der Synchronisierung wird es nach AddOns entpackt, und seine Abhängigkeiten werden aufgelöst."
+    },
+    {
+      "question": "Welche Sprachen bietet die Anwendung?",
+      "answer": "Englisch, Französisch, Deutsch, Spanisch, Russisch und Ukrainisch. Sie können die Systemsprache übernehmen oder in der Anwendung eine andere Sprache einstellen."
+    },
+    {
+      "question": "Wie aktualisiere ich die Anwendung?",
+      "answer": "Die Anwendung kann nach einer neuen Version suchen und die Download-Seite öffnen. Laden Sie das Update herunter und installieren Sie es selbst. Unter ☰ → „Updates“ finden Sie „Jetzt prüfen“ und „Beim Start prüfen“."
+    },
+    {
+      "question": "Kann ich den ESO Addons Updater weiter nutzen?",
+      "answer": "Wenn Sie ihn bereits verwenden, kann er die Anwendung weiterhin aktualisieren und starten. Für eine Neuinstallation laden Sie den Manager direkt herunter."
+    },
+    {
+      "question": "Wo finde ich Einstellungen, Cache-Dateien und Protokolle?",
+      "answer": "Wählen Sie unter ☰ → „App-Ordner“ den Eintrag „Konfiguration“, „App-Cache“ oder „Eigene Addons“. Gespeicherte Protokolle finden Sie über ☰ → „Protokoll“ → „Ordner öffnen“."
+    },
+    {
+      "question": "Warum warnt Windows SmartScreen vor der Anwendung?",
+      "answer": "Die Anwendung ist nicht signiert. Prüfen Sie vor dem Öffnen, ob die Datei aus der Originalveröffentlichung auf GitHub stammt, und vergleichen Sie ihren Hash. Falls Sie fortfahren möchten, wählen Sie „Weitere Informationen“ → „Trotzdem ausführen“."
+    },
+    {
+      "question": "Wie überprüfe ich einen Download?",
+      "answer": "Berechnen Sie den SHA-256-Hash und vergleichen Sie ihn mit dem Eintrag für die Datei in SHA256SUMS aus derselben Veröffentlichung."
+    },
+    {
+      "question": "Wie melde ich ein Problem mit der Anwendung?",
+      "answer": "Wählen Sie ☰ → „Support“ → „Problem melden“. Beschreiben Sie das Problem und entscheiden Sie, welche Diagnosedaten Sie beifügen. Unter Hilfe finden Sie auch den öffentlichen Issue-Tracker auf GitHub."
+    }
+  ]
+}

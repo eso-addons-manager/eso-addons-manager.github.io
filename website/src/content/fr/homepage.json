@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "eyebrow": "The Elder Scrolls Online",
+    "title": "ESO Addons Manager",
+    "subtitle": "Vos addons, en toute simplicité.",
+    "description": "Installez, mettez à jour et supprimez vos addons ESO. Analysez votre installation existante et laissez l’application gérer les bibliothèques dont vos addons ont besoin.",
+    "viewDownloads": "Voir les téléchargements",
+    "platformLabel": "Disponible pour",
+    "screenshot": {
+      "src": "/screenshots/main-interface.webp",
+      "width": 1919,
+      "height": 1040,
+      "alt": "Catalogue d’ESO Addons Manager avec un addon sélectionné, sa description et les miniatures de ses captures d’écran"
+    }
+  },
+  "notice": {
+    "title": "Important avant la première utilisation",
+    "body": "Sauvegardez votre dossier AddOns avant la première utilisation. La synchronisation supprime du dossier choisi les fichiers et addons que le gestionnaire ne gère pas. Sélectionnez soigneusement le dossier.",
+    "bullets": [
+      "Dans ☰ → « Dossier AddOns », utilisez « Choisir » ou « Changer » pour sélectionner le dossier AddOns du jeu.",
+      "Utilisez « Analyser » puis vérifiez les addons reconnus avant de lancer la première synchronisation.",
+      "Laissez « Synchroniser au démarrage » désactivé jusqu’à la fin de l’analyse. Une synchronisation automatique peut supprimer les fichiers ajoutés en dehors du gestionnaire avant que vous ayez pu les analyser."
+    ]
+  }
+}

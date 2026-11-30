@@ -1,0 +1,12 @@
+{
+  "title": "Ausblick",
+  "subtitle": "Unter Releases auf GitHub finden Sie die bereits veröffentlichten Funktionen.",
+  "plannedBadge": "Unbestätigt",
+  "items": [
+    {
+      "title": "Installierte Addons importieren und exportieren",
+      "description": "Verfügbarkeit und Zeitpunkt sind noch nicht von der Projektleitung bestätigt.",
+      "status": "planned"
+    }
+  ]
+}

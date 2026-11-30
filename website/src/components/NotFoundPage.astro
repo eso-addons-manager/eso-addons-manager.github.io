@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from './layout/Header.astro';
+import Footer from './layout/Footer.astro';
+import Button from './ui/Button.astro';
+import { loadSiteContent } from '../data/site-content';
+import { navigation } from '../data/navigation';
+import { localePath, type Locale } from '../data/locales';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = await loadSiteContent(locale);
+const nav = navigation(content.nav, locale);
+const meta = {
+  ...content.meta,
+  title: `${content.ui.notFoundTitle} — ${content.header.brandName}`,
+  description: content.ui.notFoundDescription.replace('{brand}', () => content.header.brandName),
+};
+---
+
+<BaseLayout meta={meta} skipToContent={content.skipToContent} locale={locale} indexable={false}>
+  <Header slot="header" content={content.header} links={nav.primary} locale={locale} languageLabel={content.ui.languageLabel} />
+  <div class="container-page section-padding">
+    <p class="text-accent">404</p>
+    <h1>{content.ui.notFoundTitle}</h1>
+    <Button href={localePath(locale)} variant="primary">{content.ui.notFoundHome}</Button>
+  </div>
+  <Footer slot="footer" content={content.footer} brandName={content.header.brandName} sections={nav.footer} />
+</BaseLayout>
+
+<style>
+  .section-padding {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-5);
+    min-height: 50vh;
+    align-content: center;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: var(--font-size-4xl);
+  }
+</style>

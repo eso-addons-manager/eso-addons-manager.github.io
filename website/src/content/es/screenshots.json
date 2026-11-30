@@ -1,0 +1,55 @@
+{
+  "title": "Capturas de pantalla",
+  "subtitle": "Conoce la interfaz de ESO Addons Manager. Selecciona una captura para verla a tamaño completo.",
+  "viewFullSize": "Ver a tamaño completo (se abre en otra pestaña)",
+  "items": [
+    {
+      "src": "/screenshots/main-interface.webp",
+      "title": "Catálogo",
+      "description": "Explora los complementos con la búsqueda, los filtros, las opciones de orden y las descripciones detalladas.",
+      "alt": "Catálogo con un complemento seleccionado, su descripción y las miniaturas de sus capturas"
+    },
+    {
+      "src": "/screenshots/installed-addons.webp",
+      "title": "Complementos instalados",
+      "description": "Consulta y gestiona los complementos de ESO que tienes instalados.",
+      "alt": "Catálogo con complementos instalados y sus detalles"
+    },
+    {
+      "src": "/screenshots/dependencies.webp",
+      "title": "Dependencias",
+      "description": "Explora las dependencias con el filtro específico del catálogo.",
+      "alt": "Filtro Dependencias activo con una lista de bibliotecas"
+    },
+    {
+      "src": "/screenshots/libraries.webp",
+      "title": "Gestión de bibliotecas",
+      "description": "Consulta los proveedores disponibles y las opciones recomendadas.",
+      "alt": "Pestaña Bibliotecas con varios proveedores para LibAddonMenu"
+    },
+    {
+      "src": "/screenshots/exclusions.webp",
+      "title": "Reglas de exclusión",
+      "description": "Configura tus exclusiones y revisa las automáticas.",
+      "alt": "Pestaña Exclusiones con reglas editables y una lista separada de reglas automáticas"
+    },
+    {
+      "src": "/screenshots/favourites.webp",
+      "title": "Favoritos",
+      "description": "Accede rápidamente a tus complementos favoritos.",
+      "alt": "Catálogo filtrado para mostrar los complementos favoritos"
+    },
+    {
+      "src": "/screenshots/diagnostic-log.webp",
+      "title": "Registro de diagnóstico",
+      "description": "Revisa la actividad de la aplicación y el resultado de las sincronizaciones.",
+      "alt": "Pestaña Registro con eventos de sincronización y otras actividades registradas"
+    },
+    {
+      "src": "/screenshots/menu.webp",
+      "title": "Menú de la aplicación",
+      "description": "Accede a los precios TTC, las carpetas, el idioma y la comprobación de actualizaciones.",
+      "alt": "Menú abierto con opciones de actualización, carpetas, idioma y TTC"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Funktionen",
+  "subtitle": "Durchsuchen Sie den Katalog, übernehmen Sie vorhandene Addons und halten Sie Addons und Bibliotheken aktuell.",
+  "items": [
+    {
+      "icon": "download",
+      "title": "Addons installieren, aktualisieren und entfernen",
+      "description": "Verwalten Sie Katalog-Addons und ihre Updates an einem Ort."
+    },
+    {
+      "icon": "refresh",
+      "title": "Addons und Bibliotheken synchronisieren",
+      "description": "Wählen Sie „Synchronisieren“, um verwaltete Addons und die benötigten Bibliotheken zu aktualisieren."
+    },
+    {
+      "icon": "link",
+      "title": "Abhängigkeiten automatisch verwalten",
+      "description": "Die Anwendung installiert und aktualisiert benötigte Bibliotheken und entfernt sie, sobald kein Addon sie mehr braucht."
+    },
+    {
+      "icon": "search",
+      "title": "Vorhandene Addons scannen",
+      "description": "Übernehmen Sie die bereits im AddOns-Ordner vorhandenen Addons vor der Synchronisierung."
+    },
+    {
+      "icon": "rocket",
+      "title": "Beim Start synchronisieren",
+      "description": "Synchronisieren Sie automatisch beim Start. Schalten Sie die Option erst nach dem Scan ein, wenn Sie den Ordner und die Ergebnisse geprüft haben."
+    },
+    {
+      "icon": "library",
+      "title": "Bibliotheksanbieter auswählen",
+      "description": "Wenn die Anwendung Sie um eine Auswahl bittet, merkt sie sich den Anbieter. Unter „Bibliotheken“ können Sie die Auswahl ändern oder auf automatisch zurücksetzen."
+    },
+    {
+      "icon": "ban",
+      "title": "Ausschlüsse und Datei-Patches",
+      "description": "Schützen Sie Dateien mit „Ausschlüsse“ vor dem Löschen. Mit „Patches“ wenden Sie gezielte Änderungen bei der Synchronisierung erneut an."
+    },
+    {
+      "icon": "package",
+      "title": "Eigene Addons als ZIP-Archiv",
+      "description": "Legen Sie ZIP-Archive außerhalb des Katalogs unter „Eigene Addons“ ab. Die Synchronisierung entpackt sie und löst ihre Abhängigkeiten auf."
+    },
+    {
+      "icon": "star",
+      "title": "Addons suchen und als Favoriten speichern",
+      "description": "Suchen Sie nach Name, Autor oder Ordner, filtern Sie den Katalog und speichern Sie nützliche Addons als Favoriten."
+    },
+    {
+      "icon": "coins",
+      "title": "Preise von Tamriel Trade Centre",
+      "description": "Wenn TTC installiert ist, können Sie die Preistabellen beim Synchronisieren aktualisieren. Wählen Sie unter „TTC-Preise“ Europa oder Amerika."
+    },
+    {
+      "icon": "fileText",
+      "title": "Sechs Sprachen und Update-Prüfung",
+      "description": "Übernehmen Sie die Systemsprache oder wählen Sie eine andere Sprache in der Anwendung. Bei einer neuen Version kann die Anwendung die Download-Seite öffnen."
+    }
+  ]
+}

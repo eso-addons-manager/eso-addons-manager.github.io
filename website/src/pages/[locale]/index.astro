@@ -1,0 +1,9 @@
+---
+import HomePage from '../../components/HomePage.astro';
+import { localizedPaths } from '../../data/locales';
+
+export const getStaticPaths = localizedPaths;
+const { locale } = Astro.params;
+---
+
+<HomePage locale={locale} />

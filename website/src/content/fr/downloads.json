@@ -1,0 +1,43 @@
+{
+  "title": "Téléchargement",
+  "subtitle": "Choisissez le paquet adapté à votre système ou l’archive ZIP autonome. Les fichiers proviennent de la publication originale sur GitHub.",
+  "fallbackLink": "Voir les versions sur GitHub",
+  "releaseLink": "Version sur GitHub (notes en langue d’origine)",
+  "checksumNote": "Comparez l’empreinte SHA-256 du fichier téléchargé avec celle qui figure dans le fichier SHA256SUMS de la même version.",
+  "latestVersion": "Version stable",
+  "publishedOn": "Publiée le",
+  "noReleaseAvailable": "Consultez les versions GitHub pour trouver les téléchargements à jour.",
+  "noPackagesAvailable": "La dernière version ne propose aucun paquet pour cette plateforme.",
+  "noCompatiblePackages": "La dernière version ne propose aucun paquet pour les plateformes indiquées.",
+  "checksumsLabel": "Sommes de contrôle",
+  "unclassifiedAssets": "Autres fichiers",
+  "packageLabels": {
+    "exe": "Programme d’installation (EXE)",
+    "zip": "Archive autonome (ZIP)",
+    "dmg": "Image disque (DMG)",
+    "appimage": "AppImage",
+    "deb": "Paquet Debian (DEB)",
+    "rpm": "RPM",
+    "pkgTarZst": "Paquet Arch (pkg.tar.zst)"
+  },
+  "platforms": [
+    {
+      "name": "Windows",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Sous Windows x64, choisissez le programme d’installation ou l’archive ZIP autonome. L’application n’est pas signée. Windows SmartScreen peut donc signaler un éditeur inconnu."
+    },
+    {
+      "name": "macOS",
+      "detail": "Apple Silicon ARM64",
+      "architecture": "ARM64",
+      "note": "Sous macOS, une puce Apple Silicon (ARM64) est nécessaire. Choisissez le DMG ou l’archive ZIP autonome."
+    },
+    {
+      "name": "Linux",
+      "detail": "AMD64",
+      "architecture": "AMD64",
+      "note": "Sous Linux x86-64, choisissez un paquet DEB, RPM ou Arch selon votre distribution. L’AppImage et l’archive ZIP autonome sont également disponibles."
+    }
+  ]
+}

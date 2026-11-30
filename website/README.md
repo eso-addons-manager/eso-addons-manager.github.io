@@ -33,18 +33,23 @@ The static output is in `website/dist/`. Open [localhost:4321](http://127.0.0.1:
 | `website/src/pages/` | Home, 404, discovery files, screenshots and release JSON endpoints |
 | `website/src/layouts/`, `website/src/components/` | HTML shell, reusable UI and homepage sections |
 | `website/src/styles/` | Design tokens, global styles and typography |
-| `website/src/content/en/` | English copy and Markdown setup steps |
+| `website/src/content/{en,fr,de,es,uk}/` | JSON copy and Markdown setup steps by language |
+| `website/src/data/locales.ts` | Astro locale list, paths and language names |
 | `website/src/content.config.ts`, `website/src/data/content-schema.ts` | Collection and shared validation schemas |
 | `website/src/data/github.ts`, `website/src/data/releases.ts` | Release fetching, validation and package selection |
 | `website/public/` | Brand assets and screenshots |
 | `.pages.yml`, `.github/workflows/` | CMS forms and CI/deployment |
 
-Edit sections in `website/src/components/sections/`, shared UI in `website/src/components/ui/`, and global colors and spacing in `website/src/styles/tokens.css`. Store editorial copy under `website/src/content/en/`. Update the content schema and matching CMS form together when adding fields. For an indexed page, add an Astro file under `website/src/pages/`, use the base layout and SEO metadata, and include its root-relative route in the sitemap. Verify the direct URL, refresh and inbound links. Add a locale only after its routes and translations are agreed. The English site keeps `/`. Give the new locale its own content, collection entries, CMS forms, canonical URLs and language metadata, then verify navigation and alternate-language links.
+Edit sections in `website/src/components/sections/`, shared UI in `website/src/components/ui/`, and global colors and spacing in `website/src/styles/tokens.css`. Store editorial copy under the corresponding language directory. Update the content schema and matching CMS fields together when adding fields.
+
+English uses `/`. French, German, Spanish and Ukrainian use `/fr/`, `/de/`, `/es/` and `/uk/`. Each directory holds section JSON, SEO metadata and Markdown setup steps. The four translations also have a `ui.json` for the language selector label and the 404 page. The shared layout supplies the canonical and reciprocal language links for each homepage. GitHub Pages serves the root 404 for unknown paths. The generated language-specific 404 pages are available directly, for example at `/fr/404/`.
+
+Use the glossary and pinned README revision in [the localization source log](../docs/i18n/SOURCES.md) when updating translations. Verify app terminology and behaviour against the corresponding stable tag. Use the local fragment `#download` in localized Markdown to keep readers in the same language. Before publishing, run `npm test` and `npm run verify:build` after the build. The artifact checker compares the English HTML with the original snapshot when the editorial inputs match that revision.
 
 ## Edit with Pages CMS
 
 1. Open [Pages CMS](https://app.pagescms.org/) and select **Sign in with GitHub**. Install the GitHub App on the repository owner account if needed, then grant it write access to **eso-addons-manager.github.io**.
-2. Open the site repository and choose a preview branch based on current `main` under **Branches**. Select a form such as **FAQ**, **Getting Started steps** or **Gallery**, enter the change and select **Save**. Supply descriptive alt text for gallery images.
+2. Open the site repository and choose a preview branch based on current `main` under **Branches**. For translations, open **Français**, **Deutsch**, **Español** or **Українська** and select a form. Enter the change and select **Save**. Supply descriptive alt text for gallery images.
 3. In GitHub, open **Actions → Astro website** and choose the pull request run for the CMS change. To preview a branch on demand, select **Run workflow** and choose that branch. Download the preview ZIP from **Artifacts**. The `siteSha` in `_data/releases.json` identifies the built commit.
 4. Save approved content on **Branches → main** for production. Review the matching **Deploy website to GitHub Pages** run and confirm the resulting `siteSha` at [release data](https://eso-addons-manager.github.io/_data/releases.json).
 

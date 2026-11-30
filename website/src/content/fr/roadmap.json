@@ -1,0 +1,12 @@
+{
+  "title": "Feuille de route",
+  "subtitle": "Suivez les versions sur GitHub pour découvrir les fonctionnalités disponibles.",
+  "plannedBadge": "Non confirmé",
+  "items": [
+    {
+      "title": "Importation et exportation des addons installés",
+      "description": "Le responsable du projet doit encore confirmer la disponibilité et le calendrier.",
+      "status": "planned"
+    }
+  ]
+}

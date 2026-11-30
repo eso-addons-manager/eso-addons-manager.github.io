@@ -1,0 +1,78 @@
+{
+  "title": "Preguntas frecuentes",
+  "subtitle": "Respuestas sobre la instalación, la configuración segura, las actualizaciones y la solución de problemas.",
+  "items": [
+    {
+      "question": "¿Qué es ESO Addons Manager?",
+      "answer": "Una aplicación de escritorio gratuita y de código abierto para gestionar los complementos de The Elder Scrolls Online. Puedes usarla como alternativa independiente a Minion para instalar, actualizar y eliminar complementos."
+    },
+    {
+      "question": "¿ESO Addons Manager es gratuito?",
+      "answer": "Sí. La aplicación se distribuye bajo la licencia MIT. Su código y sus versiones publicadas están disponibles en GitHub."
+    },
+    {
+      "question": "¿Qué sistemas son compatibles?",
+      "answer": "Windows x64, macOS con Apple Silicon (ARM64) y Linux x86-64."
+    },
+    {
+      "question": "¿Cómo instalo la aplicación?",
+      "answer": "Elige el instalador, el paquete de Linux o el ZIP independiente que corresponda a tu sistema. Consulta Descargas y el primer paso de la guía Primeros pasos."
+    },
+    {
+      "question": "¿La sincronización elimina archivos de la carpeta AddOns?",
+      "answer": "Sí. La aplicación elimina de la carpeta seleccionada los archivos y complementos que no gestiona. Haz una copia de seguridad de la carpeta y analízala antes de sincronizar."
+    },
+    {
+      "question": "¿Cómo incorporo los complementos que ya tengo?",
+      "answer": "Selecciona la carpeta AddOns del juego y elige «Sí, analizar» cuando aparezca la pregunta. También puedes ir a ☰ → «Carpeta AddOns» → «Analizar». Revisa los complementos reconocidos antes de sincronizar."
+    },
+    {
+      "question": "¿Qué hace la opción «Sincronizar al iniciar»?",
+      "answer": "Ejecuta una sincronización al abrir la aplicación. Analiza los complementos añadidos fuera del gestor antes de la próxima sincronización automática, ya que esta podría eliminarlos."
+    },
+    {
+      "question": "¿Cómo se gestionan las dependencias?",
+      "answer": "El gestor instala, actualiza y elimina las bibliotecas según se necesiten. Si te pide elegir un proveedor, los preferidos se señalan con «Recomendado». Tu elección se guarda y puedes cambiarla o restablecer el modo automático en «Bibliotecas»."
+    },
+    {
+      "question": "¿Cómo actualizo los precios de Tamriel Trade Centre?",
+      "answer": "Si tienes instalado TTC, el gestor puede actualizar sus tablas de precios al sincronizar. Activa la opción y elige Europa o América en ☰ → «Precios TTC»."
+    },
+    {
+      "question": "¿Qué son las exclusiones y los parches?",
+      "answer": "Las exclusiones protegen los archivos que coinciden con las reglas. Los parches vuelven a aplicar reglas de búsqueda y reemplazo al sincronizar. Hay exclusiones integradas para TTC y HarvestMap-Data cuando están instalados. Puedes añadir tus propias reglas con expresiones regulares."
+    },
+    {
+      "question": "¿Puedo usar complementos personalizados en ZIP?",
+      "answer": "Sí. Guarda el ZIP en la carpeta que abre ☰ → «Carpetas de la aplicación» → «Complementos personalizados». Al sincronizar, el gestor extrae el archivo en AddOns y resuelve sus dependencias."
+    },
+    {
+      "question": "¿En qué idiomas está disponible la aplicación?",
+      "answer": "En inglés, francés, alemán, español, ruso y ucraniano. Puedes usar el idioma del sistema o elegir otro en la aplicación."
+    },
+    {
+      "question": "¿Cómo actualizo la aplicación?",
+      "answer": "La aplicación puede buscar una nueva versión y abrir la página de descarga. Descarga e instala tú la actualización. En ☰ → «Actualizaciones» puedes elegir «Comprobar ahora» o cambiar «Comprobar al iniciar»."
+    },
+    {
+      "question": "¿Puedo seguir usando ESO Addons Updater?",
+      "answer": "Si ya lo usas, puede seguir actualizando y abriendo el gestor. Si vas a instalarlo por primera vez, descarga el gestor directamente."
+    },
+    {
+      "question": "¿Dónde encuentro la configuración, la caché y los registros?",
+      "answer": "Abre «Configuración», «Caché de la aplicación» o «Complementos personalizados» desde ☰ → «Carpetas de la aplicación». Para ver registros guardados, usa ☰ → «Registro» → «Abrir carpeta»."
+    },
+    {
+      "question": "¿Por qué Windows SmartScreen muestra un aviso?",
+      "answer": "La aplicación no está firmada. Comprueba que el archivo procede de la publicación original en GitHub y compara su hash antes de abrirlo. Si decides continuar, elige «Más información» → «Ejecutar de todas formas»."
+    },
+    {
+      "question": "¿Cómo verifico una descarga?",
+      "answer": "Calcula el hash SHA-256 del archivo y compáralo con la entrada correspondiente en SHA256SUMS de la misma versión."
+    },
+    {
+      "question": "¿Cómo informo de un problema con la aplicación?",
+      "answer": "Entra en ☰ → «Soporte» → «Informar de un problema». Describe lo ocurrido y elige los datos de diagnóstico que quieres adjuntar. La sección Ayuda también enlaza al seguimiento público de incidencias en GitHub."
+    }
+  ]
+}

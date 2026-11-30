@@ -1,0 +1,61 @@
+{
+  "title": "Fonctionnalités",
+  "subtitle": "Parcourez le catalogue, reprenez vos addons existants et gardez vos addons et bibliothèques à jour.",
+  "items": [
+    {
+      "icon": "download",
+      "title": "Installer, mettre à jour et supprimer des addons",
+      "description": "Gérez les addons du catalogue et leurs mises à jour au même endroit."
+    },
+    {
+      "icon": "refresh",
+      "title": "Synchroniser les addons et les bibliothèques",
+      "description": "Choisissez « Synchroniser » pour actualiser vos addons gérés et les bibliothèques qu’ils utilisent."
+    },
+    {
+      "icon": "link",
+      "title": "Dépendances gérées automatiquement",
+      "description": "Le gestionnaire installe et met à jour les bibliothèques nécessaires, puis supprime celles dont aucun addon n’a plus besoin."
+    },
+    {
+      "icon": "search",
+      "title": "Analyser les addons existants",
+      "description": "Ajoutez au gestionnaire les addons déjà présents dans votre dossier AddOns avant de synchroniser."
+    },
+    {
+      "icon": "rocket",
+      "title": "Synchroniser au démarrage",
+      "description": "Lancez la synchronisation à l’ouverture de l’application. Activez cette option après avoir analysé le dossier et vérifié les résultats."
+    },
+    {
+      "icon": "library",
+      "title": "Choisir une source pour une bibliothèque",
+      "description": "Lorsque le gestionnaire vous demande de choisir, il mémorise votre choix. L’onglet « Bibliothèques » permet de le revoir ou de rétablir la sélection automatique."
+    },
+    {
+      "icon": "ban",
+      "title": "Exclusions et correctifs de fichiers",
+      "description": "Utilisez « Exclusions » pour protéger les fichiers concernés de la suppression et « Correctifs » pour réappliquer des modifications ciblées à la synchronisation."
+    },
+    {
+      "icon": "package",
+      "title": "Addons personnalisés au format ZIP",
+      "description": "Placez les archives hors catalogue dans « Addons personnalisés ». La synchronisation les extrait et résout leurs dépendances."
+    },
+    {
+      "icon": "star",
+      "title": "Rechercher des addons et les mettre en favoris",
+      "description": "Recherchez par nom, auteur ou dossier, filtrez le catalogue et retrouvez les addons utiles dans « Favoris »."
+    },
+    {
+      "icon": "coins",
+      "title": "Prix de Tamriel Trade Centre",
+      "description": "Actualisez les tables de prix de TTC pendant la synchronisation si TTC est installé. Choisissez Europe ou Amérique dans « Prix TTC »."
+    },
+    {
+      "icon": "fileText",
+      "title": "Six langues et vérification des mises à jour",
+      "description": "Utilisez la langue du système ou choisissez-en une dans l’application. Lorsque l’application détecte une mise à jour, elle peut ouvrir la page de téléchargement."
+    }
+  ]
+}

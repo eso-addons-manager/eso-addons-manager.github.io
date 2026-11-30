@@ -1,6 +1,6 @@
 import { lstatSync } from 'node:fs';
 import type { SatteriProcessorOptions } from '@astrojs/markdown-satteri';
-import { sectionLabels } from './navigation';
+import { sectionLabels } from './navigation.ts';
 
 const publicImagePath = /^\/(?:brand|screenshots)\/[a-z0-9][a-z0-9._-]*\.(?:avif|gif|jpe?g|png|webp)$/i;
 const anchors = new Set(['#hero', '#main-content', ...Object.keys(sectionLabels).map((id) => `#${id}`)]);

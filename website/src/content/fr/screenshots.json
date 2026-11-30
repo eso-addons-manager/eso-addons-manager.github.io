@@ -1,0 +1,55 @@
+{
+  "title": "Captures d’écran",
+  "subtitle": "Découvrez l’interface d’ESO Addons Manager. Sélectionnez une capture pour l’ouvrir en taille réelle.",
+  "viewFullSize": "Voir en taille réelle (nouvel onglet)",
+  "items": [
+    {
+      "src": "/screenshots/main-interface.webp",
+      "title": "Catalogue",
+      "description": "Parcourez les addons avec la recherche, les filtres, le tri et les fiches détaillées.",
+      "alt": "Catalogue avec un addon sélectionné, sa description et les miniatures de ses captures"
+    },
+    {
+      "src": "/screenshots/installed-addons.webp",
+      "title": "Addons installés",
+      "description": "Consultez et gérez vos addons ESO installés.",
+      "alt": "Catalogue affichant les addons installés et leurs détails"
+    },
+    {
+      "src": "/screenshots/dependencies.webp",
+      "title": "Dépendances",
+      "description": "Parcourez les dépendances à l’aide du filtre dédié dans le catalogue.",
+      "alt": "Filtre Dépendances actif avec une liste de bibliothèques"
+    },
+    {
+      "src": "/screenshots/libraries.webp",
+      "title": "Gestion des bibliothèques",
+      "description": "Consultez les sources disponibles et les options recommandées.",
+      "alt": "Onglet Bibliothèques avec plusieurs sources pour LibAddonMenu"
+    },
+    {
+      "src": "/screenshots/exclusions.webp",
+      "title": "Règles d’exclusion",
+      "description": "Configurez vos propres exclusions et consultez les exclusions automatiques.",
+      "alt": "Onglet Exclusions avec les règles modifiables et la liste des règles automatiques"
+    },
+    {
+      "src": "/screenshots/favourites.webp",
+      "title": "Favoris",
+      "description": "Retrouvez rapidement les addons mis en favoris.",
+      "alt": "Catalogue filtré pour afficher les addons favoris"
+    },
+    {
+      "src": "/screenshots/diagnostic-log.webp",
+      "title": "Journal de diagnostic",
+      "description": "Consultez l’activité de l’application et les résultats des synchronisations.",
+      "alt": "Onglet Journal avec les synchronisations et d’autres événements enregistrés"
+    },
+    {
+      "src": "/screenshots/menu.webp",
+      "title": "Menu de l’application",
+      "description": "Accédez aux prix TTC, aux dossiers, à la langue et à la vérification des mises à jour.",
+      "alt": "Menu ouvert avec les options de mise à jour, de dossiers, de langue et de TTC"
+    }
+  ]
+}
