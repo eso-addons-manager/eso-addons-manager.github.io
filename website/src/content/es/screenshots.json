@@ -6,7 +6,7 @@
     {
       "src": "/screenshots/main-interface.webp",
       "title": "Catálogo",
-      "description": "Explora los complementos con la búsqueda, los filtros, las opciones de orden y las descripciones detalladas.",
+      "description": "Busca complementos por nombre, autor o carpeta y filtra u ordena el catálogo. Selecciona un complemento para leer su descripción y su registro de cambios, ver sus capturas o abrir su página en esoui.com.",
       "alt": "Catálogo con un complemento seleccionado, su descripción y las miniaturas de sus capturas"
     },
     {

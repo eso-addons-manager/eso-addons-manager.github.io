@@ -6,7 +6,7 @@
     {
       "src": "/screenshots/main-interface.webp",
       "title": "Catalogue",
-      "description": "Parcourez les addons avec la recherche, les filtres, le tri et les fiches détaillées.",
+      "description": "Recherchez un addon par nom, auteur ou dossier, puis filtrez ou triez le catalogue. Sélectionnez un addon pour lire sa description et son journal des modifications, voir ses captures d’écran ou ouvrir sa page sur esoui.com.",
       "alt": "Catalogue avec un addon sélectionné, sa description et les miniatures de ses captures"
     },
     {

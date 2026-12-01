@@ -50,7 +50,7 @@
     {
       "icon": "coins",
       "title": "Tamriel Trade Centre prices",
-      "description": "Update TTC price tables during Sync when TTC is installed. Select Europe or America in TTC prices."
+      "description": "With TTC installed and Update prices enabled, Sync updates its price tables without the separate TTC client. Choose Europe or America in TTC prices."
     },
     {
       "icon": "fileText",

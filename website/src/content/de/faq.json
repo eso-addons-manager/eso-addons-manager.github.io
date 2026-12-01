@@ -36,11 +36,11 @@
     },
     {
       "question": "Wie aktualisiere ich die Preise von Tamriel Trade Centre?",
-      "answer": "Wenn TTC installiert ist, kann die Anwendung beim Synchronisieren die Preistabellen aktualisieren. Aktivieren Sie die Option und wählen Sie Europa oder Amerika unter ☰ → „TTC-Preise“."
+      "answer": "Wenn TTC installiert ist, kann die Anwendung beim Synchronisieren die Preistabellen ohne den separaten TTC-Client aktualisieren. Aktivieren Sie unter ☰ → „TTC-Preise“ die Option „Preise aktualisieren“ und wählen Sie Europa oder Amerika."
     },
     {
       "question": "Was sind Ausschlüsse und Patches?",
-      "answer": "Ausschlüsse schützen passende Dateien vor dem Löschen. Patches wenden Regeln zum Suchen und Ersetzen bei der Synchronisierung an. Für TTC und HarvestMap-Data gelten bei der Installation integrierte Ausschlüsse. Eigene Regeln können Sie mit regulären Ausdrücken hinzufügen."
+      "answer": "Ausschlüsse schützen passende Dateien vor dem Löschen. Für installierte TTC- und HarvestMap-Data-Addons gibt es integrierte Ausschlüsse. Patches ändern Dateiinhalte beim Synchronisieren. Integrierte Patches für installierte Addons werden automatisch angewendet und sind schreibgeschützt. Sie können eigene Ausschlüsse und Patches mit regulären Ausdrücken hinzufügen, die Reihenfolge eigener Patches ändern und sie einzeln ein- oder ausschalten."
     },
     {
       "question": "Kann ich eigene Addons als ZIP verwenden?",
@@ -60,7 +60,7 @@
     },
     {
       "question": "Wo finde ich Einstellungen, Cache-Dateien und Protokolle?",
-      "answer": "Wählen Sie unter ☰ → „App-Ordner“ den Eintrag „Konfiguration“, „App-Cache“ oder „Eigene Addons“. Gespeicherte Protokolle finden Sie über ☰ → „Protokoll“ → „Ordner öffnen“."
+      "answer": "Die Anwendung verwendet die Standardordner des Betriebssystems für das jeweilige Benutzerkonto und speichert die Einstellungen in app.ini. Wählen Sie unter ☰ → „App-Ordner“ den Eintrag „Konfiguration“, „App-Cache“ oder „Eigene Addons“. Gespeicherte Protokolle finden Sie über ☰ → „Protokoll“ → „Ordner öffnen“."
     },
     {
       "question": "Warum warnt Windows SmartScreen vor der Anwendung?",
@@ -73,6 +73,10 @@
     {
       "question": "Wie melde ich ein Problem mit der Anwendung?",
       "answer": "Wählen Sie ☰ → „Support“ → „Problem melden“. Beschreiben Sie das Problem und entscheiden Sie, welche Diagnosedaten Sie beifügen. Unter Hilfe finden Sie auch den öffentlichen Issue-Tracker auf GitHub."
+    },
+    {
+      "question": "Kann ich veraltete Addons installieren?",
+      "answer": "Einige ältere Addons sind ausgeblendet, weil sie nicht mehr gepflegt werden. Um sie anzuzeigen und installieren zu können, aktivieren Sie ☰ → „Experimentell“ → „Veraltete Addons“. Diese experimentelle Option ist standardmäßig ausgeschaltet. Die Kompatibilität mit der aktuellen ESO-Version kann je nach Addon variieren."
     }
   ]
 }

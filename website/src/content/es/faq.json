@@ -36,11 +36,11 @@
     },
     {
       "question": "¿Cómo actualizo los precios de Tamriel Trade Centre?",
-      "answer": "Si tienes instalado TTC, el gestor puede actualizar sus tablas de precios al sincronizar. Activa la opción y elige Europa o América en ☰ → «Precios TTC»."
+      "answer": "Si tienes instalado TTC, el gestor puede actualizar sus tablas al sincronizar sin usar el cliente independiente de TTC. En ☰ → «Precios TTC», activa «Actualizar precios» y elige Europa o América."
     },
     {
       "question": "¿Qué son las exclusiones y los parches?",
-      "answer": "Las exclusiones protegen los archivos que coinciden con las reglas. Los parches vuelven a aplicar reglas de búsqueda y reemplazo al sincronizar. Hay exclusiones integradas para TTC y HarvestMap-Data cuando están instalados. Puedes añadir tus propias reglas con expresiones regulares."
+      "answer": "Las exclusiones protegen los archivos que coinciden con las reglas. Hay exclusiones integradas para TTC y HarvestMap-Data cuando están instalados. Los parches modifican el contenido de los archivos al sincronizar. Los parches integrados de los complementos instalados se aplican automáticamente y son de solo lectura. Puedes añadir tus propias reglas de exclusión y de parche con expresiones regulares, cambiar el orden de los parches personalizados y activarlos o desactivarlos por separado."
     },
     {
       "question": "¿Puedo usar complementos personalizados en ZIP?",
@@ -60,7 +60,7 @@
     },
     {
       "question": "¿Dónde encuentro la configuración, la caché y los registros?",
-      "answer": "Abre «Configuración», «Caché de la aplicación» o «Complementos personalizados» desde ☰ → «Carpetas de la aplicación». Para ver registros guardados, usa ☰ → «Registro» → «Abrir carpeta»."
+      "answer": "La aplicación usa las ubicaciones estándar del sistema operativo para cada cuenta de usuario y guarda la configuración en app.ini. Abre «Configuración», «Caché de la aplicación» o «Complementos personalizados» desde ☰ → «Carpetas de la aplicación». Para ver registros guardados, usa ☰ → «Registro» → «Abrir carpeta»."
     },
     {
       "question": "¿Por qué Windows SmartScreen muestra un aviso?",
@@ -73,6 +73,10 @@
     {
       "question": "¿Cómo informo de un problema con la aplicación?",
       "answer": "Entra en ☰ → «Soporte» → «Informar de un problema». Describe lo ocurrido y elige los datos de diagnóstico que quieres adjuntar. La sección Ayuda también enlaza al seguimiento público de incidencias en GitHub."
+    },
+    {
+      "question": "¿Puedo instalar complementos obsoletos?",
+      "answer": "Algunos complementos antiguos se ocultan porque figuran como descontinuados. Para mostrarlos y poder instalarlos, activa ☰ → «Experimental» → «Complementos obsoletos». Esta opción experimental está desactivada de forma predeterminada. La compatibilidad con la versión actual de ESO depende del complemento."
     }
   ]
 }

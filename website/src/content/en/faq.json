@@ -36,11 +36,11 @@
     },
     {
       "question": "How do I update Tamriel Trade Centre prices?",
-      "answer": "With TTC installed, Sync can refresh its price tables. Set the toggle and choose Europe or America in ☰ menu → TTC prices."
+      "answer": "With TTC installed, Sync can refresh its price tables without the separate TTC client. In ☰ menu → TTC prices, turn on Update prices and choose Europe or America."
     },
     {
       "question": "What are Exclusions and Patches?",
-      "answer": "Exclusions protect matching files from deletion. Patches reapply find-and-replace rules during Sync. Built-in exclusions cover TTC and HarvestMap-Data when installed. You can add your own rules using regular expressions."
+      "answer": "Exclusions protect matching files from deletion, with built-in rules for installed TTC and HarvestMap-Data. Patches modify file contents during Sync. Built-in patches for installed add-ons apply automatically and are read-only. You can add your own exclusion and patch rules using regular expressions, reorder custom patches, and turn them on or off individually."
     },
     {
       "question": "Can I use custom ZIP add-ons?",
@@ -60,7 +60,7 @@
     },
     {
       "question": "Where can I find settings, cached files and logs?",
-      "answer": "Open Configuration, App cache or Custom add-ons from ☰ menu → App folders. For saved logs, use ☰ menu → Log → Open folder."
+      "answer": "The app uses standard per-user locations for your operating system and stores settings in app.ini. Open Configuration, App cache or Custom add-ons from ☰ menu → App folders. For saved logs, use ☰ menu → Log → Open folder."
     },
     {
       "question": "Why does Windows SmartScreen warn about the application?",
@@ -73,6 +73,10 @@
     {
       "question": "How do I report an application problem?",
       "answer": "Open ☰ menu → Support → Report a problem. Describe what happened and choose which diagnostics to include. The Support section also links to the public GitHub issue tracker."
+    },
+    {
+      "question": "Can I install outdated add-ons?",
+      "answer": "Some older add-ons are hidden because they are listed as discontinued. To show them for installation, turn on ☰ menu → Experimental → Outdated add-ons. This option is experimental and off by default. Compatibility with the current ESO version varies."
     }
   ]
 }

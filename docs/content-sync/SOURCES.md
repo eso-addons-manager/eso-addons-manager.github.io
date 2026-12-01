@@ -11,3 +11,19 @@
 | Винятки й патчі | Правила для встановлених TTC і HarvestMap-Data, вбудовані патчі, регулярні вирази та обробка увімкнених власних патчів у заданому порядку. Інтерфейс вбудованих патчів дозволяє копіювання без редагування. [Винятки](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/core/src/exclusions.rs#L44) · [Патчі](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/core/src/patches.rs#L28) · [Вкладка](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/src/screen/patches.rs#L94) |
 | Дані | Застосунок використовує стандартні каталоги поточного користувача, коли ОС їх надає. `app.ini` і каталоги відкриваються через меню. [Шляхи](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/src/paths.rs#L16) · [Меню](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/src/main.rs#L1995) |
 | Каталог | Пошук за назвою, автором і текою. Доступні опис, журнал змін аддона, галерея та перехід на сторінку ESOUI. [Пошук](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/core/src/catalogue.rs#L385) · [Інтерфейс каталогу](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/src/screen/catalogue.rs#L515) |
+
+## Назви експериментального пункту
+
+| Мова | Група меню | Пункт |
+| --- | --- | --- |
+| English | Experimental | Outdated add-ons |
+| Français | Expérimental | Addons obsolètes |
+| Deutsch | Experimentell | Veraltete Addons |
+| Español | Experimental | Complementos obsoletos |
+| Українська | Експериментальне | Застарілі аддони |
+
+Назви Scan, Sync, Sync on launch, Libraries, Exclusions, Patches, Custom add-ons, налаштування TTC і шлях до журналів звірено з відповідними `app.ftl`. [Локалізації v0.4.1](https://github.com/powerbq/eso-addons-manager/tree/v0.4.1/i18n)
+
+Вкладка Patches присутня в коді v0.4.1. Вісім поточних знімків візуально переглянуто. На них вкладки Patches немає. У дереві релізу, README та вкладеннях до релізу офіційного актуального знімка вкладки не знайдено. Точну візуальну відповідність решти інтерфейсу v0.4.1 позначено NOT VERIFIED. [Панель вкладок](https://github.com/powerbq/eso-addons-manager/blob/v0.4.1/src/main.rs#L2137) · [Файли релізу](https://github.com/powerbq/eso-addons-manager/releases/tag/v0.4.1)
+
+У документації, меню та пошуку GitHub Issues за імпортом і експортом встановлених аддонів підтвердження реалізації або плану не знайдено. [Пошук у репозиторії застосунку](https://github.com/powerbq/eso-addons-manager/issues?q=import+export)
