@@ -9,6 +9,8 @@
 - PASS — Git diff підтвердив збереження стилів, компонентів, зображень, Roadmap, конфігурації Pages CMS і GitHub Actions. Збірка підтвердила SEO, п’ять маршрутів, внутрішні посилання, 38 ресурсів і порядок пакетів.
 - PASS — усі 10 URL файлів `v0.4.1` повернули HTTP 200, включно з `SHA256SUMS`.
 - PASS — Chrome production preview для всіх п’яти мов при 320, 390, 768, 1024 і 1440 px. Новий FAQ розгортається, усі вісім зображень декодуються. Перевірено відсутність горизонтального переповнення, помилок JavaScript і HTTP.
+- PASS — GitHub Actions PR №3 і публікація на GitHub Pages. [CI](https://github.com/eso-addons-manager/eso-addons-manager.github.io/actions/runs/46561641900) · [Деплой](https://github.com/eso-addons-manager/eso-addons-manager.github.io/actions/runs/46561749728)
+- PASS — опублікований SHA `a337d075d792d7bdea3d46c673b92910a15c81de`. Маршрути `/`, `/fr/`, `/de/`, `/es/` і `/uk/` повернули HTTP 200. На всіх перевірено FAQ, SEO, порядок файлів і Chrome на тих самих п’яти ширинах. [Production](https://eso-addons-manager.github.io/)
 - NOT VERIFIED — hosted Pages CMS save.
 
 ## Результат завдань A–H
