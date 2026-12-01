@@ -50,7 +50,7 @@
     {
       "icon": "coins",
       "title": "Precios de Tamriel Trade Centre",
-      "description": "Actualiza las tablas de precios al sincronizar si tienes TTC instalado. Elige Europa o América en «Precios TTC»."
+      "description": "Si TTC está instalado y «Actualizar precios» está activado, la sincronización actualiza las tablas sin usar el cliente independiente de TTC. Elige Europa o América en «Precios TTC»."
     },
     {
       "icon": "fileText",

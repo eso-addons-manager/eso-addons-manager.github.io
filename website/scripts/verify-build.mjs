@@ -23,12 +23,12 @@ const snapshot = parseReleaseSnapshot(JSON.parse(releaseData));
 if (process.env.GITHUB_SHA) assert.equal(snapshot.siteSha, process.env.GITHUB_SHA, 'Release data must match the build commit.');
 
 // Compare the rendered baseline on identical editorial input. CMS edits can still ship normally.
-const baselineContent = await englishEditorialDigest() === 'd1f4d2a176e17a56e64fb48fadf6f85c607967046fd7f2ae926eba24ef901898';
+const baselineContent = await englishEditorialDigest() === 'f41cd104b614e6f3893e88282a572356fcd7d4917f79fae06bb8112cfd59ac2c';
 if (baselineContent) {
-  assert.equal(englishPageDigest(home), 'd8ed5e4a459f4fb0bf81b50477f7ca88b7a0318f4f03c0d26b63d98587a8e720', 'English homepage differs from the baseline at 801cba8.');
-  assert.equal(englishPageDigest(notFound), 'b86e8cfb681ca1cb6710c6ffb5121f1775a5551fe38c043333dcef92570b0337', 'English 404 differs from the baseline at 801cba8.');
+  assert.equal(englishPageDigest(home), '0f6534ddec698889f4402be9b8f51dcadc6973d42244b6aeef6a23d221191ffa', 'English homepage differs from Astro Content Baseline v1.1.');
+  assert.equal(englishPageDigest(notFound), 'b86e8cfb681ca1cb6710c6ffb5121f1775a5551fe38c043333dcef92570b0337', 'English 404 differs from Astro Content Baseline v1.1.');
   if (snapshot.fingerprint === '37e68f40162461019a52b3b7cfcb16039219426e26c6488da08759527475a146') {
-    assert.equal(englishPageDigest(home, true), '69bbf28aec285815ed4462f6146cd3130bf9695621d44953f142bd1679c6ef43', 'English release display differs from the baseline at 801cba8.');
+    assert.equal(englishPageDigest(home, true), '2a2fd551c70bd651368a1f30a42e8b2f2f1ca38a99f0160fe583559f7c0de81b', 'English release display differs from Astro Content Baseline v1.1.');
   }
 }
 
@@ -101,4 +101,4 @@ await Promise.all([...assets].map(async (path) => {
   assert.ok((await stat(new URL(path, dist))).isFile(), `Missing static artifact file: ${path}`);
 }));
 console.log(`Verified ${pages.length * 2} pages, crawler files, release data and ${assets.size} referenced static files.`);
-console.log(baselineContent ? 'Verified English HTML against 801cba8.' : 'English editorial input differs from 801cba8.');
+console.log(baselineContent ? 'Verified English HTML against Astro Content Baseline v1.1.' : 'English editorial input differs from Astro Content Baseline v1.1.');

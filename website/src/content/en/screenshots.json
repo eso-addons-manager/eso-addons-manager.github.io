@@ -6,7 +6,7 @@
     {
       "src": "/screenshots/main-interface.webp",
       "title": "Catalogue",
-      "description": "Browse add-ons with search, filters, sorting and detailed descriptions.",
+      "description": "Search by add-on name, author or folder, and filter or sort the catalogue. Select an add-on to read its description and changelog, view screenshots or open its page on esoui.com.",
       "alt": "Catalogue with a selected add-on, its description and screenshot thumbnails"
     },
     {

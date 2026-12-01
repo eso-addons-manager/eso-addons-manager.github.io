@@ -36,11 +36,11 @@
     },
     {
       "question": "Comment actualiser les prix de Tamriel Trade Centre ?",
-      "answer": "Si TTC est installé, le gestionnaire peut actualiser ses tables de prix pendant la synchronisation. Activez l’option et choisissez Europe ou Amérique dans ☰ → « Prix TTC »."
+      "answer": "Si TTC est installé, la synchronisation peut actualiser ses tables de prix sans passer par le client TTC séparé. Dans ☰ → « Prix TTC », activez « Mettre à jour les prix » et choisissez Europe ou Amérique."
     },
     {
       "question": "À quoi servent les exclusions et les correctifs ?",
-      "answer": "Les exclusions protègent les fichiers concernés de la suppression. Les correctifs réappliquent des règles de recherche et de remplacement à chaque synchronisation. Des exclusions intégrées couvrent TTC et HarvestMap-Data lorsqu’ils sont installés. Vous pouvez ajouter vos propres expressions régulières."
+      "answer": "Les exclusions protègent les fichiers correspondants de la suppression. Des règles intégrées s’appliquent à TTC et à HarvestMap-Data lorsqu’ils sont installés. Les correctifs modifient le contenu des fichiers pendant la synchronisation. Les correctifs intégrés des addons installés s’appliquent automatiquement et sont en lecture seule. Vous pouvez créer vos propres règles d’exclusion et de correction avec des expressions régulières, réordonner les correctifs personnalisés et les activer ou les désactiver individuellement."
     },
     {
       "question": "Puis-je utiliser des addons personnalisés au format ZIP ?",
@@ -60,7 +60,7 @@
     },
     {
       "question": "Où trouver les paramètres, le cache et les journaux ?",
-      "answer": "Dans ☰ → « Dossiers de l’application », choisissez « Configuration », « Cache de l’application » ou « Addons personnalisés ». Pour les journaux enregistrés, utilisez ☰ → « Journal » → « Ouvrir le dossier »."
+      "answer": "L’application utilise les emplacements standard du système pour chaque utilisateur et enregistre les paramètres dans app.ini. Dans ☰ → « Dossiers de l’application », choisissez « Configuration », « Cache de l’application » ou « Addons personnalisés ». Pour les journaux enregistrés, utilisez ☰ → « Journal » → « Ouvrir le dossier »."
     },
     {
       "question": "Pourquoi Windows SmartScreen affiche-t-il un avertissement ?",
@@ -73,6 +73,10 @@
     {
       "question": "Comment signaler un problème avec l’application ?",
       "answer": "Ouvrez ☰ → « Assistance » → « Signaler un problème ». Décrivez le problème et choisissez les données de diagnostic à joindre. La section Assistance renvoie également au suivi public des problèmes sur GitHub."
+    },
+    {
+      "question": "Puis-je installer des addons obsolètes ?",
+      "answer": "Certains addons anciens sont masqués parce qu’ils sont signalés comme abandonnés. Pour les afficher et pouvoir les installer, activez ☰ → « Expérimental » → « Addons obsolètes ». Cette option expérimentale est désactivée par défaut. La compatibilité avec la version actuelle d’ESO varie."
     }
   ]
 }
