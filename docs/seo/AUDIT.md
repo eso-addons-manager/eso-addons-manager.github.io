@@ -15,3 +15,7 @@
 ## Open Graph
 
 Зображення 1200 × 630 містить золотий компас, назви гри й застосунку, слоган і перелік Windows, macOS, Linux. Додано `og:site_name`, явну `og:locale` для всіх мов, чотири `og:locale:alternate` на маршрут та локалізований alt для OG і Twitter. У спільній формі Pages CMS додано лише поле alt. [Open Graph](https://ogp.me/)
+
+## Перевірка власності
+
+Публічні verification-метатеги і файли не виявлено. Наявність property і статус індексації потребують доступу. [Інструкція](SEARCH-CONSOLE.md) · [Підтвердження Google](https://support.google.com/webmasters/answer/9008080) · [Bing](https://www.bing.com/webmasters/)
