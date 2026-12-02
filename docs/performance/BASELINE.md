@@ -33,6 +33,19 @@
 | production | Mobile | `/fr/` | 91 | 100 | 100 | 100 | 1325 | 965 | 0 | 372 | 1185 | 89798 | 5 |
 | production | Mobile | `/uk/` | 96 | 100 | 100 | 100 | 966 | 966 | 0 | 232 | 978 | 91234 | 5 |
 
+## Повторні Mobile-прогони
+
+По два додаткові прогони для початкового Performance < 90 або TBT > 200 мс. У таблиці медіани трьох прогонів для кожної метрики. Англійський production показав Performance 79, 100, 99 і TBT 944, 0, 148 мс. Підсумковий результат для маршруту — 99 і 148 мс.
+
+| Середовище | Маршрут | Performance | Accessibility | Best Practices | SEO | LCP, мс | FCP, мс | CLS | TBT, мс | SI, мс | Передано, Б | Запити |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| preview | `/de/` | 96 | 100 | 100 | 100 | 990 | 862 | 0 | 247 | 990 | 89925 | 5 |
+| preview | `/es/` | 100 | 100 | 100 | 100 | 990 | 990 | 0 | 84 | 1001 | 89650 | 5 |
+| production | `/` | 99 | 100 | 100 | 100 | 1134 | 1134 | 0 | 148 | 1162 | 88614 | 5 |
+| production | `/es/` | 98 | 100 | 100 | 100 | 925 | 925 | 0 | 176 | 925 | 89285 | 5 |
+| production | `/fr/` | 97 | 100 | 100 | 100 | 967 | 965 | 0 | 185 | 967 | 89798 | 5 |
+| production | `/uk/` | 96 | 100 | 100 | 100 | 966 | 966 | 0 | 232 | 978 | 91242 | 5 |
+
 ## Польові дані
 
 **FIELD DATA UNAVAILABLE.** CrUX Vis для production origin отримав HTTP 404 `chrome ux report data not found` від CrUX History API. PageSpeed Insights API повернув HTTP 429 через квоту. INP не визначено. TBT у таблиці — лабораторна метрика Lighthouse. [CrUX Vis](https://cruxvis.withgoogle.com/#/?view=cwvsummary&url=https%3A%2F%2Feso-addons-manager.github.io&identifier=origin&device=ALL&periodStart=0&periodEnd=-1&display=p75s)
