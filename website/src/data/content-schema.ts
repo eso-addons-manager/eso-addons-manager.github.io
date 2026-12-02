@@ -34,7 +34,7 @@ export const editorialContentSchema = z.strictObject({
     title: text,
     description: text,
     author: text,
-    socialImage: image,
+    socialImage: image.extend({ alt: text }),
     socialTitle: text.optional(),
     socialDescription: text.optional(),
   }),

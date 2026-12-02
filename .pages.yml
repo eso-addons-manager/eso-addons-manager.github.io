@@ -398,6 +398,7 @@ content:
             type: image
             required: true
             options: { media: brand }
+          - { name: alt, label: Image alternative text, type: string, required: true }
           - { name: width, label: Width in pixels, component: positiveInteger }
           - { name: height, label: Height in pixels, component: positiveInteger }
 

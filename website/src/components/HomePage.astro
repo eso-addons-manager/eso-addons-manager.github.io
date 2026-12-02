@@ -14,7 +14,7 @@ import { loadSiteContent } from '../data/site-content';
 import { navigation } from '../data/navigation';
 import { getReleaseSnapshot } from '../data/github';
 import { classifyRelease } from '../data/releases';
-import { defaultLocale, localePath, type Locale } from '../data/locales';
+import { localePath, type Locale } from '../data/locales';
 
 interface Props {
   locale: Locale;
@@ -35,7 +35,7 @@ const software = {
   operatingSystem: content.download.platforms.map(({ name }) => name).join(', '),
   offers: { '@type': 'Offer', price: 0 },
   softwareVersion: latest?.tag,
-  ...(locale !== defaultLocale && { inLanguage: locale }),
+  inLanguage: locale,
 };
 const softwareJson = JSON.stringify(software).replaceAll('<', '\\u003c');
 ---
