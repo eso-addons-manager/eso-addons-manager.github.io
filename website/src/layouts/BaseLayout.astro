@@ -45,14 +45,20 @@ const socialDescription = meta.socialDescription ?? meta.description;
         <meta property="og:url" content={canonical.href} />
         <meta property="og:title" content={socialTitle} />
         <meta property="og:description" content={socialDescription} />
-        {locale !== defaultLocale && <meta property="og:locale" content={localeInfo[locale].ogLocale} />}
+        <meta property="og:site_name" content="ESO Addons Manager" />
+        <meta property="og:locale" content={localeInfo[locale].ogLocale} />
+        {locales.filter((language) => language !== locale).map((language) => (
+          <meta property="og:locale:alternate" content={localeInfo[language].ogLocale} />
+        ))}
         <meta property="og:image" content={socialImage.href} />
+        <meta property="og:image:alt" content={meta.socialImage.alt} />
         <meta property="og:image:width" content={meta.socialImage.width.toString()} />
         <meta property="og:image:height" content={meta.socialImage.height.toString()} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={socialTitle} />
         <meta name="twitter:description" content={socialDescription} />
         <meta name="twitter:image" content={socialImage.href} />
+        <meta name="twitter:image:alt" content={meta.socialImage.alt} />
       </>
     )}
     <slot name="head" />

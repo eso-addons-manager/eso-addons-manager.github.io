@@ -11,3 +11,7 @@
 ## Title та Description
 
 До і після для всіх п’яти мов значення ідентичні. У локалізованих Title є назва застосунку та повна назва гри, а Description описує керування аддонами, бібліотеками та підтримувані ОС. README підтверджує ці можливості та позиціонування як альтернативи Minion. Сторінки вже відповідають своєму опису, тому додавання згадки про Minion чи нових ключових слів не має обґрунтованої користі. [Вихідні значення](https://github.com/eso-addons-manager/eso-addons-manager.github.io/tree/86f0a3026f8863bf1e8ef0bb333a37bb95ef22b9/website/src/content) · [README v0.4.1](https://raw.githubusercontent.com/powerbq/eso-addons-manager/v0.4.1/README.md)
+
+## Open Graph
+
+Зображення 1200 × 630 містить золотий компас, назви гри й застосунку, слоган і перелік Windows, macOS, Linux. Додано `og:site_name`, явну `og:locale` для всіх мов, чотири `og:locale:alternate` на маршрут та локалізований alt для OG і Twitter. У спільній формі Pages CMS додано лише поле alt. [Open Graph](https://ogp.me/)
