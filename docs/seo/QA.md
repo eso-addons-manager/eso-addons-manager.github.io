@@ -17,3 +17,9 @@ Chrome 158.0.8127.89 і Lighthouse 13.6.0, холодний кеш, локаль
 | /uk/ | Mobile | 97 → 100 | 798 → 1058 | 197 → 61 |
 
 Через довший LCP на `/uk/` виконано два повтори. У таблиці медіана трьох нових прогонів. Performance становив 100, 78 і 100, TBT — 61, 1054 та 0 мс. LCP зріс на 260 мс від одного історичного прогону, водночас дві інші медіани покращилися. Доступного польового підтвердження або відтворюваного погіршення загального Performance немає. Сирі звіти — `D:\eso-performance-v12\seo-reports\`.
+
+## Перевірка після деплою
+
+PASS для функціонального SHA `d614d97efcb948084820b900237b52f8330a6f5b`. CI та build/deploy GitHub Pages успішні. Production віддав очікувані `siteSha` та реліз `v0.4.1`. Усі п’ять мов повернули HTTP 200, перевірено Title, Description, lang, canonical, hreflang, robots, OG/Twitter, JSON-LD і клік кнопки Hero. HTML після скасування очікуваних дельт, sitemap і robots побайтово збіглися з вихідною версією. [CI](https://github.com/eso-addons-manager/eso-addons-manager.github.io/actions/runs/46912636882) · [Деплой](https://github.com/eso-addons-manager/eso-addons-manager.github.io/actions/runs/46912794552)
+
+Змінені файли охоплюють BaseLayout, HomePage, Hero, п’ять `seo.json`, схему, поле Pages CMS, перевірку артефакта та документацію SEO/Performance. [Повний diff](https://github.com/eso-addons-manager/eso-addons-manager.github.io/pull/6/files)
