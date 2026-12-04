@@ -3,10 +3,12 @@ import { readFile, stat } from 'node:fs/promises';
 import { parseReleaseSnapshot } from '../src/data/github.ts';
 import { defaultLocale, localeInfo, localePath, locales } from '../src/data/locales.ts';
 import { englishEditorialDigest, englishPageDigest } from './english-baseline.mjs';
+import { verifyGoogleFile, verifyHomepageMetadata } from './seo-checks.mjs';
 
 const dist = new URL('../dist/', import.meta.url);
 const site = new URL('https://eso-addons-manager.github.io/');
 const read = (path) => readFile(new URL(path, dist), 'utf8');
+await verifyGoogleFile(dist, new URL('../public/', import.meta.url));
 const [home, notFound, sitemap, robots, releaseData] = await Promise.all([
   read('index.html'), read('404.html'), read('sitemap.xml'), read('robots.txt'), read('_data/releases.json'),
 ]);
@@ -22,16 +24,6 @@ assert.ok(robots.split(/\r?\n/).includes(`Sitemap: ${new URL('/sitemap.xml', sit
 const snapshot = parseReleaseSnapshot(JSON.parse(releaseData));
 if (process.env.GITHUB_SHA) assert.equal(snapshot.siteSha, process.env.GITHUB_SHA, 'Release data must match the build commit.');
 
-// Compare the rendered baseline on identical editorial input. CMS edits can still ship normally.
-const baselineContent = await englishEditorialDigest() === '8f3db6e748b42c17fbb397637232ba48df185d2665d4de412264268df96a76c9';
-if (baselineContent) {
-  assert.equal(englishPageDigest(home), '5f1e482e8294e9b3dfdaa3f99e71d6c1f8e612089e1f77993940a6e4eb08bf88', 'English homepage differs from Astro SEO Baseline v1.3.');
-  assert.equal(englishPageDigest(notFound), 'b86e8cfb681ca1cb6710c6ffb5121f1775a5551fe38c043333dcef92570b0337', 'English 404 differs from Astro SEO Baseline v1.3.');
-  if (snapshot.fingerprint === '37e68f40162461019a52b3b7cfcb16039219426e26c6488da08759527475a146') {
-    assert.equal(englishPageDigest(home, true), '9a9143177b3a29bfcc74143cb8d4a75aa3e00447196d74b6354b1631518686a9', 'English release display differs from Astro SEO Baseline v1.3.');
-  }
-}
-
 const pages = await Promise.all(locales.map(async (locale) => {
   const path = localePath(locale);
   const prefix = path.slice(1);
@@ -42,6 +34,17 @@ const pages = await Promise.all(locales.map(async (locale) => {
     error: prefix ? await read(`${prefix}404/index.html`) : notFound,
   };
 }));
+verifyHomepageMetadata(pages);
+
+// Compare the rendered baseline on identical editorial input. CMS edits can still ship normally.
+const baselineContent = await englishEditorialDigest() === '8f3db6e748b42c17fbb397637232ba48df185d2665d4de412264268df96a76c9';
+if (baselineContent) {
+  assert.equal(englishPageDigest(home), '5f1e482e8294e9b3dfdaa3f99e71d6c1f8e612089e1f77993940a6e4eb08bf88', 'English homepage differs from Astro SEO Baseline v1.3.');
+  assert.equal(englishPageDigest(notFound), 'b86e8cfb681ca1cb6710c6ffb5121f1775a5551fe38c043333dcef92570b0337', 'English 404 differs from Astro SEO Baseline v1.3.');
+  if (snapshot.fingerprint === '37e68f40162461019a52b3b7cfcb16039219426e26c6488da08759527475a146') {
+    assert.equal(englishPageDigest(home, true), '9a9143177b3a29bfcc74143cb8d4a75aa3e00447196d74b6354b1631518686a9', 'English release display differs from Astro SEO Baseline v1.3.');
+  }
+}
 
 const findIds = (html) => [...html.matchAll(/\sid="([^"]+)"/g)].map(([, id]) => id);
 const findSections = (html) => [...html.matchAll(/<section\b[^>]*\bid="([^"]+)"/g)].map(([, id]) => id);
@@ -82,8 +85,7 @@ for (const { locale, path, html, error } of pages) {
     assert.deepEqual(links, locales.map((language) => [language, localePath(language), language, language === locale ? 'true' : undefined]));
   }
   if (locale !== defaultLocale) {
-    assert.notEqual(html.match(/<title>([^<]+)<\/title>/)?.[1], home.match(/<title>([^<]+)<\/title>/)?.[1], `${locale}: page title`);
-    for (const name of ['description', 'twitter:title', 'twitter:description', 'og:title', 'og:description']) {
+    for (const name of ['twitter:title', 'twitter:description', 'og:title', 'og:description']) {
       const key = name.startsWith('og:') ? 'property' : 'name';
       const selector = new RegExp(`<meta ${key}="${name}" content="([^"]+)"`);
       assert.ok(html.match(selector)?.[1] && html.match(selector)?.[1] !== home.match(selector)?.[1], `${locale}: ${name}`);
@@ -113,5 +115,6 @@ for (const { path: pagePath, html: homePage, error } of pages) for (const html o
 await Promise.all([...assets].map(async (path) => {
   assert.ok((await stat(new URL(path, dist))).isFile(), `Missing static artifact file: ${path}`);
 }));
-console.log(`Verified ${pages.length * 2} pages, crawler files, release data and ${assets.size} referenced static files.`);
+console.log(`Verified ${pages.length * 2} pages, crawler files, Google Search Console verification file, release data and ${assets.size} referenced static files.`);
+console.log(`Verified unique homepage titles and meta descriptions across ${pages.length} locales.`);
 console.log(baselineContent ? 'Verified English HTML against Astro SEO Baseline v1.3.' : 'English editorial input differs from Astro SEO Baseline v1.3.');
