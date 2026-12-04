@@ -1,14 +1,110 @@
 import assert from 'node:assert/strict';
-import { copyFile, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, sep } from 'node:path';
 import { test } from 'node:test';
 import { pathToFileURL } from 'node:url';
-import { verifyGoogleFile, verifyHomepageMetadata } from '../scripts/seo-checks.mjs';
+import { verifyFavicons, verifyGoogleFile, verifyHomepageMetadata, verifySitemap, verifyStructuredData } from '../scripts/seo-checks.mjs';
 import { localePath, locales } from '../src/data/locales.ts';
 
 const googleFile = 'googlee6da07330fe54382.html';
 const publicDir = new URL('../public/', import.meta.url);
+const originalIcon = await readFile(new URL('brand/favicon.ico', publicDir));
+const alteredIcon = Buffer.concat([originalIcon, Buffer.from([0])]);
+
+const faviconCases = [
+  ['identical copies', originalIcon, originalIcon],
+  ['missing root ICO', null, originalIcon, /ENOENT.*favicon\.ico/],
+  ['missing brand ICO', originalIcon, null, /ENOENT.*brand[\\/]+favicon\.ico/],
+  ['HTML payload', Buffer.from('<!doctype html><title>Not Found</title>'), originalIcon, /invalid ICO signature/],
+  ['truncated ICO', originalIcon.subarray(0, -1), originalIcon, /invalid ICO frame range/],
+  ['different brand ICO', originalIcon, Buffer.from('different'), /must match dist\/brand\/favicon\.ico/],
+  ['both built copies differ from the source', alteredIcon, alteredIcon, /must match public\/brand\/favicon\.ico/],
+];
+
+for (const [label, root, brand, expectedError] of faviconCases) {
+  test(`build favicon: ${label}`, async (context) => {
+    const directory = await mkdtemp(join(tmpdir(), 'eso-build-favicon-'));
+    context.after(() => rm(directory, { recursive: true, force: true }));
+    const dist = pathToFileURL(`${directory}${sep}`);
+    await mkdir(new URL('brand/', dist));
+    if (root) await writeFile(new URL('favicon.ico', dist), root);
+    if (brand) await writeFile(new URL('brand/favicon.ico', dist), brand);
+    if (expectedError) await assert.rejects(verifyFavicons(dist, publicDir), expectedError);
+    else await verifyFavicons(dist, publicDir);
+  });
+}
+
+const site = new URL('https://eso-addons-manager.github.io/');
+const canonicalUrls = locales.map((locale) => new URL(localePath(locale), site).href);
+const sitemap = (urls) => `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((url) => `  <url><loc>${url}</loc></url>`).join('\n')}
+</urlset>`;
+
+test('accepts the canonical locale sitemap', () => {
+  verifySitemap(sitemap(canonicalUrls), canonicalUrls);
+});
+
+test('rejects a missing sitemap URL', () => {
+  assert.throws(() => verifySitemap(sitemap(canonicalUrls.slice(1)), canonicalUrls), /canonical locale URLs/);
+});
+
+test('rejects duplicate sitemap URLs', () => {
+  const duplicated = [...canonicalUrls.slice(0, -1), canonicalUrls[0]];
+  assert.throws(() => verifySitemap(sitemap(duplicated), canonicalUrls), /canonical locale URLs/);
+});
+
+test('rejects a sitemap with the wrong namespace or invalid entry nesting', () => {
+  const valid = sitemap(canonicalUrls);
+  assert.throws(() => verifySitemap(valid.replace('/0.9', '/1.0'), canonicalUrls), /urlset namespace/);
+  assert.throws(() => verifySitemap(valid.replace('</loc>', '</link>'), canonicalUrls), /Unexpected markup/);
+});
+
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': new URL('#website', site).href,
+  url: site.href,
+  name: 'ESO Addons Manager',
+};
+const software = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'ESO Addons Manager' };
+const script = (value) => `<script type="application/ld+json">${JSON.stringify(value)}</script>`;
+
+test('accepts separate WebSite and SoftwareApplication scripts on the root homepage', () => {
+  assert.deepEqual(verifyStructuredData(script(software) + script(website), '/', site), {
+    software, standaloneWebsiteScript: script(website),
+  });
+});
+
+test('finds JSON-LD entities in arrays and graphs with inherited context', () => {
+  const siteNode = { ...website };
+  delete siteNode['@context'];
+  const html = script([{ '@context': 'https://schema.org', '@graph': [siteNode, software] }]);
+  assert.deepEqual(verifyStructuredData(html, '/', site).software, software);
+});
+
+test('accepts a localized SoftwareApplication without another WebSite', () => {
+  assert.deepEqual(verifyStructuredData(script(software), '/fr/', site).software, software);
+});
+
+const invalidStructuredData = [
+  ['absent WebSite', script(software), '/', /exactly one WebSite/],
+  ['wrong name', script(software) + script({ ...website, name: 'GitHub' }), '/', /WebSite name/],
+  ['wrong URL', script(software) + script({ ...website, url: new URL('fr/', site).href }), '/', /WebSite url/],
+  ['wrong identifier', script(software) + script({ ...website, '@id': 'https://example.com/#website' }), '/', /WebSite @id/],
+  ['wrong context', script(software) + script({ ...website, '@context': 'https://example.com' }), '/', /Schema.org context/],
+  ['duplicate WebSite', script(website) + script({ '@graph': [{ ...website, '@type': ['Thing', 'https://schema.org/WebSite'] }, software] }), '/', /exactly one WebSite/],
+  ['invalid JSON-LD', script(software) + '<script nonce="example" type=\'application/ld+json\'>{broken</script>', '/', /invalid JSON-LD/],
+  ['missing SoftwareApplication', script(website), '/', /exactly one SoftwareApplication/],
+  ['localized WebSite', script(software) + script(website), '/uk/', /only on the root homepage/],
+];
+
+for (const [label, html, path, expectedError] of invalidStructuredData) {
+  test(`structured data: rejects ${label}`, () => {
+    assert.throws(() => verifyStructuredData(html, path, site), expectedError);
+  });
+}
 
 const verificationCases = [
   ['valid root file', (file) => copyFile(new URL(googleFile, publicDir), file)],

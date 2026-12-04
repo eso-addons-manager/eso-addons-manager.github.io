@@ -14,7 +14,7 @@ import { loadSiteContent } from '../data/site-content';
 import { navigation } from '../data/navigation';
 import { getReleaseSnapshot } from '../data/github';
 import { classifyRelease } from '../data/releases';
-import { localePath, type Locale } from '../data/locales';
+import { defaultLocale, localePath, type Locale } from '../data/locales';
 
 interface Props {
   locale: Locale;
@@ -37,11 +37,21 @@ const software = {
   softwareVersion: latest?.tag,
   inLanguage: locale,
 };
-const softwareJson = JSON.stringify(software).replaceAll('<', '\\u003c');
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': new URL('/#website', Astro.site).href,
+  url: new URL('/', Astro.site).href,
+  name: 'ESO Addons Manager',
+};
+const serializeJsonLd = (data: object) => JSON.stringify(data).replaceAll('<', '\\u003c');
 ---
 
 <BaseLayout meta={content.meta} skipToContent={content.skipToContent} locale={locale}>
-  <script slot="head" is:inline type="application/ld+json" set:html={softwareJson}></script>
+  <Fragment slot="head">
+    <script is:inline type="application/ld+json" set:html={serializeJsonLd(software)}></script>
+    {locale === defaultLocale && <script is:inline type="application/ld+json" set:html={serializeJsonLd(website)}></script>}
+  </Fragment>
   <Header slot="header" content={content.header} links={nav.primary} locale={locale} languageLabel={content.ui.languageLabel} />
   <Hero content={content.hero} notice={content.notice} />
   <Features content={content.features} />
